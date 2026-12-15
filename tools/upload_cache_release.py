@@ -9,6 +9,7 @@ import json
 import os
 import subprocess
 import sys
+import shutil
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -48,9 +49,6 @@ def sha256(path):
 def main():
     if len(sys.argv) != 3:
         raise SystemExit('Usage: python upload_cache_release.py "/path/CACHE CROWN" "/path/cache_sha256.txt"')
-    token = os.environ.get("GH_TOKEN", "").strip()
-    if not token:
-        raise SystemExit("Set GH_TOKEN first. Do not paste the token into chat or save it in this script.")
     cache = Path(sys.argv[1]).resolve()
     checksum_file = Path(sys.argv[2]).resolve()
     if not cache.is_dir() or not checksum_file.is_file():
@@ -81,6 +79,11 @@ def main():
     if not entries:
         raise SystemExit("No files found in checksum list.")
     print(f"Verified {len(entries)} files. Total: {sum(x[3] for x in entries) / (1024**3):.2f} GiB")
+    token = os.environ.get("GH_TOKEN", "").strip()
+    if not token:
+        raise SystemExit("PRECHECK OK. Next set GH_TOKEN. Do not paste the token into chat or save it in this script.")
+    if not shutil.which("curl"):
+        raise SystemExit("curl is missing. Install it with: pkg install curl")
 
     release_url = f"{API}/releases/tags/{TAG}"
     try:
