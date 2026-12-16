@@ -27,8 +27,9 @@ public final class CacheManager {
 
     private static final String MANIFEST_URL =
             "https://raw.githubusercontent.com/verik0082025-coder/blackrusisa/main/cache/manifest.json";
-    private static final int CONNECT_TIMEOUT = 15000;
-    private static final int READ_TIMEOUT = 30000;
+    private static final int CONNECT_TIMEOUT = 30000;
+    private static final int READ_TIMEOUT = 120000;
+    private static final int MAX_ATTEMPTS = 4;
 
     private final Context context;
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
@@ -61,6 +62,8 @@ public final class CacheManager {
                     String relativePath = item.getString("path");
                     String url = item.getString("url");
                     String expectedHash = item.getString("sha256").toLowerCase();
+                    long expectedSize = item.optLong("size", -1L);
+
                     if (!url.startsWith("https://")) throw new Exception("Разрешены только HTTPS-ссылки");
                     if (relativePath.startsWith("/") || relativePath.contains("..") || relativePath.contains("\\")) {
                         throw new Exception("Недопустимый путь файла: " + relativePath);
@@ -83,10 +86,15 @@ public final class CacheManager {
 
                     postStatus(listener, "Скачивание: " + relativePath);
                     File temp = new File(target.getAbsolutePath() + ".part");
-                    download(url, temp);
+                    downloadWithResume(url, temp, expectedSize);
+
                     if (!expectedHash.equals(sha256(temp))) {
                         temp.delete();
                         throw new Exception("Контрольная сумма не совпала: " + relativePath);
+                    }
+                    if (expectedSize >= 0 && temp.length() != expectedSize) {
+                        temp.delete();
+                        throw new Exception("Размер файла не совпал: " + relativePath);
                     }
                     if (target.exists() && !target.delete()) throw new Exception("Не удалось заменить файл");
                     if (!temp.renameTo(target)) throw new Exception("Не удалось сохранить файл: " + relativePath);
@@ -102,7 +110,7 @@ public final class CacheManager {
     }
 
     private String readText(String address) throws Exception {
-        HttpURLConnection connection = open(address);
+        HttpURLConnection connection = open(address, 0);
         try (InputStream in = new BufferedInputStream(connection.getInputStream())) {
             java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
             byte[] buffer = new byte[8192];
@@ -114,30 +122,72 @@ public final class CacheManager {
         }
     }
 
-    private void download(String address, File destination) throws Exception {
-        HttpURLConnection connection = open(address);
-        try (InputStream in = new BufferedInputStream(connection.getInputStream());
-             FileOutputStream out = new FileOutputStream(destination)) {
-            byte[] buffer = new byte[64 * 1024];
-            int count;
-            while ((count = in.read(buffer)) != -1) out.write(buffer, 0, count);
-            out.getFD().sync();
-        } finally {
-            connection.disconnect();
+    private void downloadWithResume(String address, File destination, long expectedSize) throws Exception {
+        Exception lastError = null;
+        for (int attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+            HttpURLConnection connection = null;
+            try {
+                long offset = destination.isFile() ? destination.length() : 0L;
+                if (expectedSize >= 0 && offset > expectedSize) {
+                    if (!destination.delete()) throw new Exception("Не удалось очистить повреждённую временную загрузку");
+                    offset = 0L;
+                }
+                if (expectedSize >= 0 && offset == expectedSize) return;
+
+                connection = open(address, offset);
+                int code = connection.getResponseCode();
+
+                if (offset > 0 && code == HttpURLConnection.HTTP_OK) {
+                    // Server ignored Range: restart this file cleanly.
+                    if (!destination.delete()) throw new Exception("Не удалось перезапустить загрузку");
+                    offset = 0L;
+                } else if (offset > 0 && code != HttpURLConnection.HTTP_PARTIAL) {
+                    throw new Exception("Сервер не поддерживает докачку: HTTP " + code);
+                } else if (offset == 0 && code != HttpURLConnection.HTTP_OK) {
+                    throw new Exception("Сервер вернул HTTP " + code);
+                }
+
+                try (InputStream in = new BufferedInputStream(connection.getInputStream());
+                     FileOutputStream out = new FileOutputStream(destination, offset > 0)) {
+                    byte[] buffer = new byte[64 * 1024];
+                    int count;
+                    while ((count = in.read(buffer)) != -1) {
+                        out.write(buffer, 0, count);
+                    }
+                    out.getFD().sync();
+                }
+
+                if (expectedSize >= 0 && destination.length() != expectedSize) {
+                    throw new Exception("Загрузка прервалась: получено " + destination.length()
+                            + " из " + expectedSize + " байт");
+                }
+                return;
+            } catch (Exception e) {
+                lastError = e;
+                if (attempt < MAX_ATTEMPTS) {
+                    try {
+                        Thread.sleep(1500L * attempt);
+                    } catch (InterruptedException interrupted) {
+                        Thread.currentThread().interrupt();
+                        throw new Exception("Загрузка прервана");
+                    }
+                }
+            } finally {
+                if (connection != null) connection.disconnect();
+            }
         }
+        throw new Exception("Не удалось скачать файл после " + MAX_ATTEMPTS
+                + " попыток. Частичная загрузка сохранена для продолжения. "
+                + (lastError == null ? "" : lastError.getMessage()));
     }
 
-    private HttpURLConnection open(String address) throws Exception {
+    private HttpURLConnection open(String address, long offset) throws Exception {
         HttpURLConnection connection = (HttpURLConnection) new URL(address).openConnection();
         connection.setConnectTimeout(CONNECT_TIMEOUT);
         connection.setReadTimeout(READ_TIMEOUT);
         connection.setInstanceFollowRedirects(true);
-        connection.setRequestProperty("User-Agent", "VERZU-Launcher/0.1");
-        int code = connection.getResponseCode();
-        if (code < 200 || code >= 300) {
-            connection.disconnect();
-            throw new Exception("Сервер вернул HTTP " + code);
-        }
+        connection.setRequestProperty("User-Agent", "VERZU-Launcher/0.2");
+        if (offset > 0) connection.setRequestProperty("Range", "bytes=" + offset + "-");
         return connection;
     }
 
