@@ -1,4 +1,2183 @@
 {
   "version": 1,
-  "files": []
+  "files": [
+    {
+      "path": "VERZU_REPORT.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/298e4c8050a0__VERZU_REPORT.zip",
+      "sha256": "0e5de8ddae1e9ab4b5d73dd94998d517bfa02dc53afddf9c65812ccd4c63ac6f",
+      "size": 3260944
+    },
+    {
+      "path": "audio/audiostream/streams.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/dd1be6651003__streams.bpc",
+      "sha256": "d67ad4b4acacef41e5f0b646c6d47e20f0dde9a62cf2b879846647a3d1f25a7a",
+      "size": 58518346
+    },
+    {
+      "path": "audio/samples/GENERIC.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7d09a4798fd5__GENERIC.bpc",
+      "sha256": "e0fa4027377d4d20c7bec2b8b28dd13883ba32083f44cefbbc9c7c0fd0b18430",
+      "size": 7058705
+    },
+    {
+      "path": "audio/samples/STEPS.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/70980c46bc92__STEPS.bpc",
+      "sha256": "c9cbfee01349376dc97167b1912732bf842ce8e02c7937f7c756987080de9ac8",
+      "size": 162767
+    },
+    {
+      "path": "audio/samples/VEHICLE.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/deb6fb31b519__VEHICLE.bpc",
+      "sha256": "0d02551c94d05864670d713bcfec8c4041be6f8f59ce065425852946d1852246",
+      "size": 60881542
+    },
+    {
+      "path": "common.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6f2c49e3171f__common.bpc",
+      "sha256": "9460eae6ec0e0f43ee0ef1d6dc9319be91a0b3b14967df0fc969ff6eaba0e32d",
+      "size": 6913456
+    },
+    {
+      "path": "gui.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1134d6d9a429__gui.bpc",
+      "sha256": "ffa6da64ac95d9c9c840761b6d6feb5469e83cd7ca4b79ef5b51b7fc8fac4e43",
+      "size": 2753350
+    },
+    {
+      "path": "jni/Android.mk",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d725058c26e3__Android.mk",
+      "sha256": "3342822f03e9a073ad9b689a8e2c5181ab4dc9d034945c1313dbb9cdb7e1c235",
+      "size": 826
+    },
+    {
+      "path": "jni/Application.mk",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/42a526075d45__Application.mk",
+      "sha256": "fb2bca5667bc4c988a3b57c3c0dcac623c5d0e997283a3fbe17c8e6b2eda059c",
+      "size": 109
+    },
+    {
+      "path": "jni/api_patch.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1b21ec35de6c__api_patch.cpp",
+      "sha256": "a59b01a0efd265b37da687df1279c073a7be18aa5a8f63e4b09819b1aefd634d",
+      "size": 5608
+    },
+    {
+      "path": "jni/api_patch.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0a33facaabfd__api_patch.h",
+      "sha256": "6c862beec9758234c8f44499945483ef3a40dea80b2d6cdbd8f10de97f813e40",
+      "size": 395
+    },
+    {
+      "path": "jni/app.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/678b8414b4ce__app.cpp",
+      "sha256": "560f5225e16f66b3e13ae45a10ccb2090d86761b5e8ea8025c2362bf6866feb6",
+      "size": 342
+    },
+    {
+      "path": "jni/app.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ab5def761926__app.h",
+      "sha256": "5033e01546fa785b5a63b722892f445cfc28ac6ed97819dac27a18f6fc5761bf",
+      "size": 318
+    },
+    {
+      "path": "jni/client_config.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1f82035135e0__client_config.h",
+      "sha256": "11ab55d8efc8f400e7f2a2257938503051e9abe78638e6be0151ccc46bf1c2b5",
+      "size": 1597
+    },
+    {
+      "path": "jni/engine_profile.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9fe60cd30fab__engine_profile.h",
+      "sha256": "e536453406ddf10e7be64d5e496bf3db5e09aa7f3095365dc144967a9b4fbc1a",
+      "size": 2003
+    },
+    {
+      "path": "jni/entry.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9ba0e6cf14f1__entry.cpp",
+      "sha256": "890695e68366b7f048e7aa607e72963c78a1418386c50ae7f8dad2fc2e02e07e",
+      "size": 6769
+    },
+    {
+      "path": "jni/entry.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6d2b393e2457__entry.h",
+      "sha256": "6c64fb1beac9d996948682103d72378b6a9223ef54c00e7226a7c3fa34acd31e",
+      "size": 447
+    },
+    {
+      "path": "jni/game/CPlayerPed.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0777a6ec2e26__CPlayerPed.cpp",
+      "sha256": "e2397edaea99e36a7702e5e43d85e9049c4f341186f47f6844d116257f0c67aa",
+      "size": 823
+    },
+    {
+      "path": "jni/game/CPlayerPed.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/264e1d71a97b__CPlayerPed.h",
+      "sha256": "327d9639c2862b1994524fe4a5c7f2c23d4cc55da7060d240c3547e7a450715a",
+      "size": 468
+    },
+    {
+      "path": "jni/game/chat.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bdcabee38403__chat.cpp",
+      "sha256": "27ea300bf4097deeda5663e750baf2c922bac540f733c788a3af11032230fbcc",
+      "size": 919
+    },
+    {
+      "path": "jni/game/chat.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/051a2ca476e2__chat.h",
+      "sha256": "0ba1abfbee640498494a433b0a3f265a33066d07eaafb107e09dd028c4236b0c",
+      "size": 293
+    },
+    {
+      "path": "jni/game/crash_guard.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/058cf7ba142d__crash_guard.cpp",
+      "sha256": "cdfa36a774aee44c66bc707b9d60698024c2804257ee8af532b7acb27d4a03a8",
+      "size": 15389
+    },
+    {
+      "path": "jni/game/crash_guard.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/383a2924cdb8__crash_guard.h",
+      "sha256": "ae74c83334166c414ad46e2d5eb0eef65ac3999633f1a9951c92adc72d93a06b",
+      "size": 2045
+    },
+    {
+      "path": "jni/game/gui_event_logger.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2fee027753ee__gui_event_logger.cpp",
+      "sha256": "8add125de28825eb61c627ba0da27aff132f96c3ebf7ffb91ddf88dae7d37d82",
+      "size": 3597
+    },
+    {
+      "path": "jni/game/gui_event_logger.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0a1bb8dad2d7__gui_event_logger.h",
+      "sha256": "a89dc997dd1d8a81c41bcbe7c3265485a7154151713bf7780c7c0d62d76828c0",
+      "size": 422
+    },
+    {
+      "path": "jni/game/hooks.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cabbd3cc461a__hooks.cpp",
+      "sha256": "e252a33386f50a912e1373817be7c595257123e91b706c212dc5cb2534f3aefe",
+      "size": 25700
+    },
+    {
+      "path": "jni/game/hooks.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fee912d907cb__hooks.h",
+      "sha256": "d94ab0dfd52b138cdaef45c93f0000959ca121b345f411bddccf1689b60165d5",
+      "size": 2781
+    },
+    {
+      "path": "jni/game/hud_buttons.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a418f23c114f__hud_buttons.cpp",
+      "sha256": "dbebceb2d821e258fb7bec173c9ef89eab8c2a8008ebe5fff3ea0d062b3402ff",
+      "size": 9616
+    },
+    {
+      "path": "jni/game/hud_buttons.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7cd452a0ce36__hud_buttons.h",
+      "sha256": "7de24f76f541a5e405a27ed227ba687335024f36918151fba42daf7e8a3281d4",
+      "size": 777
+    },
+    {
+      "path": "jni/game/math/matrix.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/adf262037784__matrix.cpp",
+      "sha256": "d578d4da04f2c38e68331c421a68bc8917348350ad90f4b36b6aee2af6405f2b",
+      "size": 270
+    },
+    {
+      "path": "jni/game/math/matrix.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3f309abe46cc__matrix.h",
+      "sha256": "5eb8ceb5349f743cad74db5f556d7b86820d06f8edec453ba385dee3028aa6ca",
+      "size": 568
+    },
+    {
+      "path": "jni/game/math/quaternion.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e8792991d90c__quaternion.h",
+      "sha256": "18964e68b4f8efec3a3e27bdc37eea64e0376f22ecc754177039106e20843da8",
+      "size": 85
+    },
+    {
+      "path": "jni/game/math/vector.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9015ce6f48bd__vector.h",
+      "sha256": "2a26e27072223cde199db2350031e16e6fc7b4414d3ea99a20087781e06e0455",
+      "size": 2356
+    },
+    {
+      "path": "jni/game/math/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e9495909b6a5__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/game/rw/rw.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/928536c78676__rw.cpp",
+      "sha256": "309e79698ed3cfdd89920774dbda3a65f9775fada9114ddcbf783aedd1ddbe10",
+      "size": 201
+    },
+    {
+      "path": "jni/game/rw/rw.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3ab23d6ae22f__rw.h",
+      "sha256": "f1299ae0695a21ed389c1f30eb26f5ac7cd314c46423922573f02e07b5b40a9e",
+      "size": 309
+    },
+    {
+      "path": "jni/game/rw/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9bb7f49799ea__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/game/softrecover.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/38eda30d9f4b__softrecover.h",
+      "sha256": "080beb698bfe5b81d05e2bdb8887cf4bf9436d332df087bb3ffead9c82bd1706",
+      "size": 10575
+    },
+    {
+      "path": "jni/game/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ccf44a5ae1ff__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/main.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/02ee33ee371e__main.cpp",
+      "sha256": "e7e1739eb387859aae644225480e637071a0582004f8b2a00788de476382678a",
+      "size": 4469
+    },
+    {
+      "path": "jni/main.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a2ae6b7748bb__main.h",
+      "sha256": "ec0264a280db719d4b70d064d4a9ceafd8fde01e0faff70aaca3f220773b7e54",
+      "size": 344
+    },
+    {
+      "path": "jni/number_formatter.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/208274bab413__number_formatter.h",
+      "sha256": "92f2b9dcc0fb923cd7f3bc2be410bf69d959087442f627bc662cc476857dcd52",
+      "size": 1564
+    },
+    {
+      "path": "jni/offsets.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/20303e4a21e5__offsets.cpp",
+      "sha256": "11c045ae568df2a4ce821291e07f53f6e97c261d84efd7831ca43f74e3474ede",
+      "size": 5749
+    },
+    {
+      "path": "jni/offsets.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4360cbd240ad__offsets.h",
+      "sha256": "fe4edb05eaccc6570a17bbacac9528b13e65f7e6232794fd6bbcda9102654e61",
+      "size": 419
+    },
+    {
+      "path": "jni/plugin.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e62bae81c413__plugin.cpp",
+      "sha256": "a5f2419d04dbbb5fe5a29f199f4b48e7b433bee702f689a8297d89453bd087f3",
+      "size": 3960
+    },
+    {
+      "path": "jni/plugin.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b3d274770e2d__plugin.h",
+      "sha256": "d974fd704e5b5087925eae1ac3cd44e00a367c49ab5c3a81a71fa13e73b549c6",
+      "size": 442
+    },
+    {
+      "path": "jni/plugin/common.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0ad8906f7ac4__common.cpp",
+      "sha256": "2edcdedc8951156f03350519cd5928240848d744e9db461b4291f115d0ae8bda",
+      "size": 25538
+    },
+    {
+      "path": "jni/plugin/common.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2efce9355942__common.h",
+      "sha256": "05b7b3a353cb5471f6e26fdc992a6d7b58dc85c211b426c74cc0d78ead7313bb",
+      "size": 13569
+    },
+    {
+      "path": "jni/plugin/localplayer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8df9ffbcbad6__localplayer.h",
+      "sha256": "3cf4e51f9f3bf04f090ba98937cc921b8363d291086234d446545af989c9b8c0",
+      "size": 615
+    },
+    {
+      "path": "jni/plugin/netgame.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5a0822edb462__netgame.cpp",
+      "sha256": "4b8e1b0ae4ba4572f8a22d498baf022bf1e8376431cd38a71aac5ae22ac14cfe",
+      "size": 57498
+    },
+    {
+      "path": "jni/plugin/netgame.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6e704d73c0ed__netgame.h",
+      "sha256": "59833224e4bd17af2fa57fe415405d770c00cbc2fc7b0a63676b2cb9588de09e",
+      "size": 2246
+    },
+    {
+      "path": "jni/plugin/netrpc.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c2c58f10ce52__netrpc.cpp",
+      "sha256": "029a32a0c7333f1a293a9696c174ee67e60d346958bbfbb29dc9793dfa00fd38",
+      "size": 40674
+    },
+    {
+      "path": "jni/plugin/netrpc.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c876bb312ebe__netrpc.h",
+      "sha256": "b7fd75291f67d1f2eae4e9faeabddcb187daf2bcd878a4f8308cc9a54b6a81ab",
+      "size": 703
+    },
+    {
+      "path": "jni/plugin/pools/playerpool.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3513f72e188c__playerpool.cpp",
+      "sha256": "267a7704045e5663df74d4802e199613803dbab1e714c228e061b63a4063b17e",
+      "size": 322
+    },
+    {
+      "path": "jni/plugin/pools/playerpool.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8260a2317bad__playerpool.h",
+      "sha256": "62b553cdec67cfd9184c317db67bfa8fc3d8e18c44f717eb944bb635ccb335d8",
+      "size": 637
+    },
+    {
+      "path": "jni/plugin/pools/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/aa02aa9005bf__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/plugin/remoteplayer.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7e0c99c79bb9__remoteplayer.cpp",
+      "sha256": "96bf701ac444f3705e2d4bfa689a846a14f559666b866a32faeea468cf58ec76",
+      "size": 1221
+    },
+    {
+      "path": "jni/plugin/remoteplayer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/15ab3437d762__remoteplayer.h",
+      "sha256": "3d79020fda68a1f6a72dffd465f4c58c0191323a63aee6a784814d3b1addd26c",
+      "size": 473
+    },
+    {
+      "path": "jni/plugin/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0822bedf4f78__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/tests/text_encoding_test.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3fed059cf437__text_encoding_test.cpp",
+      "sha256": "fa5575c3ebcd612dde5494784a2d37a2103d49236fb244d5563a5f5fa4a77750",
+      "size": 1433
+    },
+    {
+      "path": "jni/tests/textdraw_protocol_test.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/509e62841f77__textdraw_protocol_test.cpp",
+      "sha256": "135758dece972cfafafc82c0515b4e3372457bac8b89a51354000cfc21f55e22",
+      "size": 2115
+    },
+    {
+      "path": "jni/tests/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0fbb244beba8__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/text_encoding.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3a6486eed328__text_encoding.cpp",
+      "sha256": "dc74032952bcb71a33914c5ff8ad685cfc0332a6dc2fcb7d5bc7c69a50a78264",
+      "size": 5280
+    },
+    {
+      "path": "jni/text_encoding.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f07f365cf797__text_encoding.h",
+      "sha256": "3581918338efffca4c91fc405ac41a69a49e9bf88fd8fce5274c706703620177",
+      "size": 489
+    },
+    {
+      "path": "jni/textdraw_protocol.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3f6277830f86__textdraw_protocol.h",
+      "sha256": "c493cbcdaa5a7236cb3a2831d35439f4dc5ce44daf7c5b6818cd67ef7c6bc229",
+      "size": 3966
+    },
+    {
+      "path": "jni/vendor/Dobby/arm64-v8a/libdobby.a",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/166b1c9d577d__libdobby.a",
+      "sha256": "b0128fe5e30b5401859c389703e0515c499e0af5db9d1e4b5e8face672d61cdc",
+      "size": 366194
+    },
+    {
+      "path": "jni/vendor/Dobby/armeabi-v7a/libdobby.a",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f4682d1fc1d5__libdobby.a",
+      "sha256": "d019b4e0015743d7a2d345ef4458537efde678ee36c7b897209870b65ed9dba5",
+      "size": 283322
+    },
+    {
+      "path": "jni/vendor/Dobby/include/dobby.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6b24c993fdba__dobby.h",
+      "sha256": "7ed6e2da4bc2428c0954ccbca4d99838f25619d104e1f51eaee758ff9a86af9c",
+      "size": 4752
+    },
+    {
+      "path": "jni/vendor/Dobby/x86/libdobby.a",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b7fa32a662aa__libdobby.a",
+      "sha256": "9185c701e716db6d18ad6b721699563e0de76bd2318a3a0d5963a2283ade198f",
+      "size": 260076
+    },
+    {
+      "path": "jni/vendor/Dobby/x86_64/libdobby.a",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d0da3b8f112a__libdobby.a",
+      "sha256": "f8a8b471e6a6980791aada48ea67025b33d757fa5e537d9227f0c38d58e67e0d",
+      "size": 324824
+    },
+    {
+      "path": "jni/vendor/Dobby/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/75057b7accd0__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/vendor/RakNet/AsynchronousFileIO.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8e0d832f490e__AsynchronousFileIO.cpp",
+      "sha256": "3ee3544b3d32c21aec8522afbe3f15f5700c2d0b29d85fc6050c60f111fb02a0",
+      "size": 8564
+    },
+    {
+      "path": "jni/vendor/RakNet/AsynchronousFileIO.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/12b678be7e74__AsynchronousFileIO.h",
+      "sha256": "836e1550e81543e4eff67727dee59e8d42d4d563e7b182730fefab8103c2d146",
+      "size": 2546
+    },
+    {
+      "path": "jni/vendor/RakNet/AutopatcherPatchContext.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8ff9cf63920d__AutopatcherPatchContext.h",
+      "sha256": "3c7c67e4dad861129f3f838f5f25fc5d1cd6717b68317750d92114cf342dec0d",
+      "size": 318
+    },
+    {
+      "path": "jni/vendor/RakNet/AutopatcherRepositoryInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/56baadd8a97f__AutopatcherRepositoryInterface.h",
+      "sha256": "044d6e609e02f372af1a2cd72cd1009cab4363871c2eccf6f22ddb9f083b7518",
+      "size": 2971
+    },
+    {
+      "path": "jni/vendor/RakNet/BigTypes.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6f36cc4320a9__BigTypes.h",
+      "sha256": "c4ca3fc1a08ab8ad648011e282930fc5c376c66a6caf63355b7dc3aa0e9a5c10",
+      "size": 34163
+    },
+    {
+      "path": "jni/vendor/RakNet/BitStream.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5ea65d1586ac__BitStream.cpp",
+      "sha256": "635548c093c8d8740bb29d5505b89b06a0b74c71aaef5b3dd826b87b06db90bf",
+      "size": 20445
+    },
+    {
+      "path": "jni/vendor/RakNet/BitStream.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/316f98b2a47f__BitStream.h",
+      "sha256": "22cdddd7b306f797d575fed8b7b507b6abdb2ee48dd78bb72e2f10da6292a273",
+      "size": 54213
+    },
+    {
+      "path": "jni/vendor/RakNet/BitStream_NoTemplate.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8006c793bbb2__BitStream_NoTemplate.cpp",
+      "sha256": "e96886c4a532f94252bab0fe468f5b0eef6335a2c9dcf2429f74cb9940660f8f",
+      "size": 47927
+    },
+    {
+      "path": "jni/vendor/RakNet/BitStream_NoTemplate.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/87cc7cc54965__BitStream_NoTemplate.h",
+      "sha256": "467d0e7d890cf78954853a6386068a5f5f07ff0e936688fa927ca553252f733d",
+      "size": 23384
+    },
+    {
+      "path": "jni/vendor/RakNet/CheckSum.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e351d057520d__CheckSum.cpp",
+      "sha256": "e0d7790d1c4c7e9e65c685367be932a8d3156f578cee4561c2ac0ed4f790636c",
+      "size": 2235
+    },
+    {
+      "path": "jni/vendor/RakNet/CheckSum.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0541ac8fd033__CheckSum.h",
+      "sha256": "f0d9c7f1c6811db63ad7f6e452e97c941159395ab7a629874c679b80215cf9d9",
+      "size": 703
+    },
+    {
+      "path": "jni/vendor/RakNet/ClientContextStruct.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7a2638fdb459__ClientContextStruct.h",
+      "sha256": "604321c6f8d174668aecca659bad48abdd6ebc5c750605c62e9b42fb31405550",
+      "size": 1422
+    },
+    {
+      "path": "jni/vendor/RakNet/CommandParserInterface.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3ec0a7f2b16a__CommandParserInterface.cpp",
+      "sha256": "b0dc0db16a2164dc517d3bb1d7695de6e2683db65b328dd12e5ce028eb1c6beb",
+      "size": 5347
+    },
+    {
+      "path": "jni/vendor/RakNet/CommandParserInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/21c944f234cd__CommandParserInterface.h",
+      "sha256": "595c23a70a38518469facf28ee3d7369fa8cbc113bdaac181175919e36062285",
+      "size": 8199
+    },
+    {
+      "path": "jni/vendor/RakNet/ConsoleServer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6aa64e0de096__ConsoleServer.h",
+      "sha256": "d0643e9630d19311be6e84124a426e876418eb3ab3243751eedc11ad0e512e75",
+      "size": 2740
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_BPlusTree.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/11efb68f772c__DS_BPlusTree.h",
+      "sha256": "0c4b39d607719532fac683d375f66f116b0c22159af182d61039e52cdd94cbc6",
+      "size": 32977
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_BinarySearchTree.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0471bf802564__DS_BinarySearchTree.h",
+      "sha256": "e06f76ce505c3c720f0250b3aba20717fc14c4958ffbe22cf9f8c1cee61862e1",
+      "size": 31399
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_ByteQueue.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/34abcb40e9e0__DS_ByteQueue.cpp",
+      "sha256": "b31c5dbc1cb42d9e5908c0226cdfda1fe6342d40117cec85fa3d3712e81b5024",
+      "size": 2435
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_ByteQueue.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/dcd1bf1b6252__DS_ByteQueue.h",
+      "sha256": "2332ed8b29654e221c4044fe2597ffba1269c376c27bdf1f4a1259b9d8a889d9",
+      "size": 1401
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_Heap.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a7ede1a356c0__DS_Heap.h",
+      "sha256": "961cce44ca7ebea8f6145ce6c03e2065777f56f69f369a1ca8b52e46dbc23b0c",
+      "size": 6843
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_HuffmanEncodingTree.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c404cecd1cc9__DS_HuffmanEncodingTree.cpp",
+      "sha256": "69ca6b59a3be28857defcf2a19da738b1688e1d188680359fa59c723a0568233",
+      "size": 9745
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_HuffmanEncodingTree.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/45ce344b7b41__DS_HuffmanEncodingTree.h",
+      "sha256": "29b9cbad15f54f708ac68bb7544425f4b2dc076da1e7b8740fe845dbe9db6799",
+      "size": 2475
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_HuffmanEncodingTreeFactory.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/aa62190191ef__DS_HuffmanEncodingTreeFactory.h",
+      "sha256": "6143292e919766d3b72e5b5c9e1b36f7f67c6e10a4658c1434ca524f7bf28fda",
+      "size": 2187
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_HuffmanEncodingTreeNode.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5303c815e6d4__DS_HuffmanEncodingTreeNode.h",
+      "sha256": "c8f8d0ee8f1a9c4a2b2daaf4e8535d1dc384c36c27afd8d8228a3186f7caa0d1",
+      "size": 985
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_LinkedList.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5141604677d0__DS_LinkedList.h",
+      "sha256": "177d5c50a5176d50f9050e2a5cc8abf826ecc831b61117b51f9b82fc6492764d",
+      "size": 33379
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_List.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/417e3c6da2e5__DS_List.h",
+      "sha256": "d7074a5ec4ee361e69eb85b3cdb13c3514bb91d93b7e7e8d98e23cd0101634f4",
+      "size": 11285
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_Map.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c24d3a3633b5__DS_Map.h",
+      "sha256": "3fec0522700ff5450d6ee42593be812bb40cc7b7e7f8a5950edee0128b8f018e",
+      "size": 10600
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_MemoryPool.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bac477868158__DS_MemoryPool.h",
+      "sha256": "682fa76ff0a7531174713b70330ad95d04b49f5a9a740804d91a1473f9f9065b",
+      "size": 1646
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_OrderedChannelHeap.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/170aa221e3a2__DS_OrderedChannelHeap.h",
+      "sha256": "2a22d9181d607e486f57b0252c603cf48999a41c1b299fe2af035f1927d8ee1d",
+      "size": 10423
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_OrderedList.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3c6e714ff30d__DS_OrderedList.h",
+      "sha256": "0c57699681f713e8f660b65d49b8cb6794fb38879bdcabc68671a273622795bb",
+      "size": 8055
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_Queue.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8bea334ccd9f__DS_Queue.h",
+      "sha256": "f7362d6b13774d6c27124f7dfec3536d39084d0dad5b06562ec9c869010e57fd",
+      "size": 9383
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_QueueLinkedList.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d4186689a281__DS_QueueLinkedList.h",
+      "sha256": "624d5020f109463e3ed66b3c2369b2b9c4ad32a5d60b5dcfc65f51f69789ce48",
+      "size": 2880
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_RangeList.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7843bc32885a__DS_RangeList.h",
+      "sha256": "fee3b08a2e5f619da782c3b93098a24d3f7673705f6235357d8ad119d5f17fa7",
+      "size": 5187
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_Table.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e3c13bc4068a__DS_Table.cpp",
+      "sha256": "53afdb8abd8869137d79061d1038cd59c299cf3f83b5b979966e8abb5e02381a",
+      "size": 17513
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_Table.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/21b459ab1455__DS_Table.h",
+      "sha256": "3c1eb63b494f0fdadfe762e1da4899488b3a0c5c7a55528da3209542cb6e3f68",
+      "size": 10546
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_Tree.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7c98286bed64__DS_Tree.h",
+      "sha256": "2a7be51d86ebb31653fca7e92fc5fff215242abd8fe42f7bc93afd57d6a0cffc",
+      "size": 2363
+    },
+    {
+      "path": "jni/vendor/RakNet/DS_WeightedGraph.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fb998d20a54b__DS_WeightedGraph.h",
+      "sha256": "3ac08dcdfef4e2f2e1dfbe2d8dae0c91504bbf7c4c39280dae60082457588b9a",
+      "size": 17732
+    },
+    {
+      "path": "jni/vendor/RakNet/DataBlockEncryptor.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0c6cd9408f18__DataBlockEncryptor.cpp",
+      "sha256": "392dde656f40dced128b9dc8fc5b856b69a6580dd0672ad419d54bab730fddae",
+      "size": 6356
+    },
+    {
+      "path": "jni/vendor/RakNet/DataBlockEncryptor.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c5cdc5d00afb__DataBlockEncryptor.h",
+      "sha256": "a6b5c4fa1339f7e49ae0a3db1ff383b9fe93ee78a61d23476e12440b315fdbb8",
+      "size": 2404
+    },
+    {
+      "path": "jni/vendor/RakNet/DataCompressor.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fbb8e2cedd62__DataCompressor.cpp",
+      "sha256": "b6fbd91af28b4517b09649c3759c6a691744e9e6c7acfc60c1a155916bc4bd63",
+      "size": 2047
+    },
+    {
+      "path": "jni/vendor/RakNet/DataCompressor.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/62cbe4011506__DataCompressor.h",
+      "sha256": "544e756cf9a932c8650f75c781d5dc043208cbaf09eb4a413534bb2627254fcb",
+      "size": 1334
+    },
+    {
+      "path": "jni/vendor/RakNet/EmailSender.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1217680a9be6__EmailSender.h",
+      "sha256": "6b1dda64a53ad5ea689bdf94324e38baadec3ff5b7b1fac687106174570a338d",
+      "size": 2169
+    },
+    {
+      "path": "jni/vendor/RakNet/EncodeClassName.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d01a280c337d__EncodeClassName.cpp",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "jni/vendor/RakNet/Export.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ded77e12cbe2__Export.h",
+      "sha256": "0c8ea223972a62e7564b8437f37e81eff4c8fa5a80f87e11b5498905f22cc21b",
+      "size": 284
+    },
+    {
+      "path": "jni/vendor/RakNet/ExtendedOverlappedPool.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7db87ac46e0b__ExtendedOverlappedPool.cpp",
+      "sha256": "7483257e025f03593eb6ecc2927c4fc7dc3f630b375dcf7b3e0739587e1378d4",
+      "size": 1535
+    },
+    {
+      "path": "jni/vendor/RakNet/ExtendedOverlappedPool.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c30dab43d817__ExtendedOverlappedPool.h",
+      "sha256": "cca60d6fd692f5e4faa4a8a43a83a58987561ddec4095b06391dba5252fa06a9",
+      "size": 1426
+    },
+    {
+      "path": "jni/vendor/RakNet/FileOperations.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8d053ed76eff__FileOperations.cpp",
+      "sha256": "2fde1f095ad7987c6a45d703348581abdf4e4d3bc0e938bab4cdd101bbf486f9",
+      "size": 2267
+    },
+    {
+      "path": "jni/vendor/RakNet/FileOperations.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cbdda1b570ff__FileOperations.h",
+      "sha256": "5aa996bb6b87fefd3b7e41d96685e3a7e988a0f2a857fc49f948cec6be94c1b4",
+      "size": 382
+    },
+    {
+      "path": "jni/vendor/RakNet/FullyConnectedMesh.cpp__",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/75aecb9912bf__FullyConnectedMesh.cpp__",
+      "sha256": "ddbe3062decf91be8898fe79c8d200720efb90895db97b0ee2e19cf4e5d4312e",
+      "size": 2523
+    },
+    {
+      "path": "jni/vendor/RakNet/FullyConnectedMesh.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5267c28d637a__FullyConnectedMesh.h",
+      "sha256": "f306946da08b8df27538ee2bef1de21d3e833ef41c8886e28fc673a0779e4fa5",
+      "size": 2145
+    },
+    {
+      "path": "jni/vendor/RakNet/GetTime.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/383f6628e6ef__GetTime.cpp",
+      "sha256": "7a556ae18a7cfdca1263f9dd98878e0f0943b263c7586b3d2162991f7e07ca81",
+      "size": 2652
+    },
+    {
+      "path": "jni/vendor/RakNet/GetTime.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9c5e6347bf7d__GetTime.h",
+      "sha256": "bd5c6919383e1ff3373bc86c0fbd75802a9b4fca6fe788fce47bcb7490c1a186",
+      "size": 1354
+    },
+    {
+      "path": "jni/vendor/RakNet/InternalPacket.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cd506ba8080b__InternalPacket.h",
+      "sha256": "f986b7e555b464e52b7e0e5ea88bb7230958d724e96b34682be5ab7cd38b0dbf",
+      "size": 3649
+    },
+    {
+      "path": "jni/vendor/RakNet/InternalPacketPool.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/18198c2d6d62__InternalPacketPool.cpp",
+      "sha256": "8042abdc5f6d14831be715c923910db3cbf923d720dc7900fbeb6cc8ff989190",
+      "size": 1489
+    },
+    {
+      "path": "jni/vendor/RakNet/InternalPacketPool.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4188e6f38382__InternalPacketPool.h",
+      "sha256": "a0dbf1b2696ab3865df8ba3c6a7b4bae3a6be01be54a35e0a5faa4482ac974cf",
+      "size": 1648
+    },
+    {
+      "path": "jni/vendor/RakNet/LinuxStrings.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f398ba87da75__LinuxStrings.cpp",
+      "sha256": "51b1b8817ff963ddc16eae8d9fe24a5448a8c97ef1b4b8e1717d18317c848adc",
+      "size": 345
+    },
+    {
+      "path": "jni/vendor/RakNet/LinuxStrings.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5e2a6c22c08b__LinuxStrings.h",
+      "sha256": "be2626335231a4aabb38bd15526ce9eefc5d7d31589c3b73c10da979bed0f0b1",
+      "size": 284
+    },
+    {
+      "path": "jni/vendor/RakNet/LogCommandParser.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b451ed95f8ce__LogCommandParser.cpp",
+      "sha256": "12ce767557410f157107e84d2f1948a591444e1e44517e3b5e3c81b5e9b5918c",
+      "size": 7088
+    },
+    {
+      "path": "jni/vendor/RakNet/LogCommandParser.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cfddc7eb8fe0__LogCommandParser.h",
+      "sha256": "77eca81bda6714c3f829341d6fe49e2729e8ee16cf983d91c2f7377fa710e574",
+      "size": 5673
+    },
+    {
+      "path": "jni/vendor/RakNet/MTUSize.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1b84097d5c8e__MTUSize.h",
+      "sha256": "e6c7914c4e1ff4b611e6102120eae60d315b673fd68baed0121ff318409eb696",
+      "size": 1843
+    },
+    {
+      "path": "jni/vendor/RakNet/NetworkIDGenerator.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7a5e2a31cc2e__NetworkIDGenerator.h",
+      "sha256": "31f14513f5e694f0445568fea038ed478c9d562133f4db9cacf965fdccd052c5",
+      "size": 6488
+    },
+    {
+      "path": "jni/vendor/RakNet/NetworkTypes.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5cdbbf41cfb6__NetworkTypes.cpp",
+      "sha256": "6bdcbe99df23c1ae79600deb80cd40c1f14f96a448e65417e48589ddc43cd5e0",
+      "size": 5227
+    },
+    {
+      "path": "jni/vendor/RakNet/NetworkTypes.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8550f9853cff__NetworkTypes.h",
+      "sha256": "29c2be770c2f162d3b16fa6ff12d09dc5f91397b2b65b5e4c06f020c8a91b791",
+      "size": 9963
+    },
+    {
+      "path": "jni/vendor/RakNet/PacketEnumerations.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bbcb537f87de__PacketEnumerations.h",
+      "sha256": "9af6b8d226aed378d682d0719adffbe1263b114095d93f3f90bbc626e97c375c",
+      "size": 2645
+    },
+    {
+      "path": "jni/vendor/RakNet/PacketPool.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fd30da7da6d1__PacketPool.h",
+      "sha256": "8b0375135044e5f3c5563d3375215b39812780fc18d39908a77143c6e80fd0e8",
+      "size": 1363
+    },
+    {
+      "path": "jni/vendor/RakNet/PacketPriority.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0fd0c35ef84e__PacketPriority.h",
+      "sha256": "cbf712ae1a8ae9852655798385722f3e4e0d4114da274dc2afc957c5e7adbcd5",
+      "size": 2396
+    },
+    {
+      "path": "jni/vendor/RakNet/PluginInterface.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4d3bc6227d3b__PluginInterface.cpp",
+      "sha256": "3d9a5ca798f38209e4e2339201b2d7f44192db71c1b1a3ab79056e9a87fb6a67",
+      "size": 2905
+    },
+    {
+      "path": "jni/vendor/RakNet/PluginInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/075ec53e8515__PluginInterface.h",
+      "sha256": "a563f5ca8e1651331be6166bd491be8c9e6e512e26414c402cba8a610004c3f6",
+      "size": 4886
+    },
+    {
+      "path": "jni/vendor/RakNet/RPCMap.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d714ac74de8b__RPCMap.cpp",
+      "sha256": "a15ebe787d62cc2db8f880d117ef90ff50c1b6df39ebb554a530a60b7f457437",
+      "size": 4352
+    },
+    {
+      "path": "jni/vendor/RakNet/RPCMap.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c6191173ff1d__RPCMap.h",
+      "sha256": "c59cdca36f6f289e57363aeab23cd772258b5897eb71efa5566da701fd0afe8c",
+      "size": 1475
+    },
+    {
+      "path": "jni/vendor/RakNet/RPCNode.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1c95694f21af__RPCNode.h",
+      "sha256": "b7ad143145cb6fd1dcb083546ac5f1144b26e3a5c0720cd71e7969134b1c121b",
+      "size": 1726
+    },
+    {
+      "path": "jni/vendor/RakNet/RSACrypt.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bf71a52e1710__RSACrypt.h",
+      "sha256": "96919671b1dd5dbf3a4db06f209c21d189772d935bff0ea2ae93ac77f7fa20b1",
+      "size": 22996
+    },
+    {
+      "path": "jni/vendor/RakNet/RakAssert.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bffc01615ddc__RakAssert.h",
+      "sha256": "cf214b1880aa9cc999ace7a25541bb3092e3cb258f3cc444f78fa128b1892e19",
+      "size": 147
+    },
+    {
+      "path": "jni/vendor/RakNet/RakClient.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3c9a4cc60619__RakClient.cpp",
+      "sha256": "c3929f0c1e77f2be60232db66c28d2c7ab67be50127aaa8c29ec6aeb458dc7db",
+      "size": 15837
+    },
+    {
+      "path": "jni/vendor/RakNet/RakClient.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/abd7e90e0e9c__RakClient.h",
+      "sha256": "f189acb007568fd1e920c6f33d3528a5cb88b6af614e559710c93765b9a6e2f6",
+      "size": 27332
+    },
+    {
+      "path": "jni/vendor/RakNet/RakClientInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/dc817fd574e6__RakClientInterface.h",
+      "sha256": "5455b096c9c7ab11653eed4e15877428623cf681acacef53db4d5d21034c310f",
+      "size": 26681
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetCommandParser.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/57e745c9cddf__RakNetCommandParser.cpp",
+      "sha256": "1172cb2cc435bb3ecd99985c9a2121c3293b31ce752024649f3a5149b10d2419",
+      "size": 11721
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetCommandParser.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bcbd23dcbe47__RakNetCommandParser.h",
+      "sha256": "7856d4fce919eff97ce0c399f4b213332ef54fd5240b095a573d857de51ec9c1",
+      "size": 2731
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetDefines.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/88b66ca0352e__RakNetDefines.h",
+      "sha256": "26db601a3b89441f65fe80d851a67023156613bf3daeff5780453c541b6afab9",
+      "size": 1112
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetStatistics.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/67b09283cab5__RakNetStatistics.cpp",
+      "sha256": "4ce688c0f04f78a37263fd91f4786c3f9821c3e6e3e5e17383266e8dd8830d96",
+      "size": 7864
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetStatistics.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f9de3e0afeab__RakNetStatistics.h",
+      "sha256": "1bbcf58db1c83689d63c99b8ea091ea0f303866e6759116cd297128c5f955fdb",
+      "size": 6647
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetworkFactory.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bfb18dda9720__RakNetworkFactory.cpp",
+      "sha256": "42623ae8870a52ddd48cb07f65df767cdb9ef1c2146e898ef2359cc47f771be3",
+      "size": 1473
+    },
+    {
+      "path": "jni/vendor/RakNet/RakNetworkFactory.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bb0b7cc1ee49__RakNetworkFactory.h",
+      "sha256": "e4b949ac6dacc3c21ba0d880b22a928a41653b4f9c442f2728faf3e3497be6ef",
+      "size": 1771
+    },
+    {
+      "path": "jni/vendor/RakNet/RakPeer.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3d4d2c073f5f__RakPeer.cpp",
+      "sha256": "bfb0f3bf0c956c5d188568e2a9379f4183a0dcce6e6adba9e1a753d2c5e3e68a",
+      "size": 193645
+    },
+    {
+      "path": "jni/vendor/RakNet/RakPeer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b6134ce960dc__RakPeer.h",
+      "sha256": "e8002ab9f2bb0a3ed268ec796ee690d5857ef0814d8de0acad233c6c2d7b373d",
+      "size": 51051
+    },
+    {
+      "path": "jni/vendor/RakNet/RakPeerInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/52b25c8cd53e__RakPeerInterface.h",
+      "sha256": "bf3dc7848c394538800b366a5e0ed0b26a62bb73b43dc38dc10b236c884938a8",
+      "size": 36202
+    },
+    {
+      "path": "jni/vendor/RakNet/RakServer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2cdb335cdbf1__RakServer.h",
+      "sha256": "15e5cbaf6600dd5d7cd7683f762a0a1e967967d54a48ffe4a88c6b2d6e354026",
+      "size": 31351
+    },
+    {
+      "path": "jni/vendor/RakNet/RakServerInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f75f40855804__RakServerInterface.h",
+      "sha256": "d5c2b35da211511f7a7a2da3911cf86b893bd2e379772fe4b245340e5bfb2418",
+      "size": 31790
+    },
+    {
+      "path": "jni/vendor/RakNet/RakSleep.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fbf382f8b8b3__RakSleep.cpp",
+      "sha256": "016fa78a999285bc5eebcf9974ff5ba1e49b54c850e3d62eba0f9c7b57fd72cc",
+      "size": 324
+    },
+    {
+      "path": "jni/vendor/RakNet/RakSleep.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2aa3b6d1d7c9__RakSleep.h",
+      "sha256": "44f11f1de5ec0d9052439c48b5b91a2a6108d076922494ccdc975f25106cc45a",
+      "size": 85
+    },
+    {
+      "path": "jni/vendor/RakNet/Rand.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9c0cfe4f575d__Rand.cpp",
+      "sha256": "1f63a0c26566c5e4b1eb8ae0a1323239082ee65b9e529e474ac1ea6f5c6b4e8d",
+      "size": 7414
+    },
+    {
+      "path": "jni/vendor/RakNet/Rand.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6decd080f45a__Rand.h",
+      "sha256": "997885ad77809a68a9102284193e258bd5ccb11e4526a210966e52865e65dd73",
+      "size": 1235
+    },
+    {
+      "path": "jni/vendor/RakNet/ReliabilityLayer.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/11b2cb256d6e__ReliabilityLayer.cpp",
+      "sha256": "f7295af7c2fc47eaf9f5013cb352b515ed02b672cb99c650f9b9486540d3f9e6",
+      "size": 88704
+    },
+    {
+      "path": "jni/vendor/RakNet/ReliabilityLayer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/290ea3e371fe__ReliabilityLayer.h",
+      "sha256": "05911b790c288282614b1b126677f4bebb4e450cc9e61f9ce2a1d0fbe03d954c",
+      "size": 16250
+    },
+    {
+      "path": "jni/vendor/RakNet/Replica.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/19aed1f7997e__Replica.h",
+      "sha256": "d8d48dc6502ddb1951414c35f3a2b2bbc09c1d72f3a6436338ce6296853e9574",
+      "size": 8364
+    },
+    {
+      "path": "jni/vendor/RakNet/ReplicaEnums.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d5d29f17e53c__ReplicaEnums.h",
+      "sha256": "8496d144a3414eaa7d0e8da2930e6a9161ac66808d481facd2e711b3f3fe5127",
+      "size": 1972
+    },
+    {
+      "path": "jni/vendor/RakNet/RouterInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/08d8973cf403__RouterInterface.h",
+      "sha256": "67182343074d7581b9deed98fad3aa5129f55247a308d4c4faa05931780531de",
+      "size": 380
+    },
+    {
+      "path": "jni/vendor/RakNet/SAMP/SAMPRPC.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/429476a00b62__SAMPRPC.cpp",
+      "sha256": "2e6ab57ceb349bf30b1bdd7d0be07c4e4c7b3620371d2edfa255bbe38cbce3f7",
+      "size": 4744
+    },
+    {
+      "path": "jni/vendor/RakNet/SAMP/SAMPRPC.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ae774da4669f__SAMPRPC.h",
+      "sha256": "d64305f4466dfab985b350b35038f51845fa0c2047019823e9ae3197dbe1d3c6",
+      "size": 4902
+    },
+    {
+      "path": "jni/vendor/RakNet/SAMP/samp_auth.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b20e84271192__samp_auth.cpp",
+      "sha256": "b6218c613c089b630655375494dbe4f57a2de0e7effe7216a9e9ef9b52e82224",
+      "size": 39783
+    },
+    {
+      "path": "jni/vendor/RakNet/SAMP/samp_netencr.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/56f8eceb5f9e__samp_netencr.cpp",
+      "sha256": "9852531dc2aaf370e84c8f379b110ea562906c1c58b7f02996682a97f142d2e8",
+      "size": 2577
+    },
+    {
+      "path": "jni/vendor/RakNet/SAMP/samp_netencr.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/df7a88d431d1__samp_netencr.h",
+      "sha256": "433128756f7e9fbe09500bfbd8da2f20940a703617cbc8202601f15fdcb8ce71",
+      "size": 219
+    },
+    {
+      "path": "jni/vendor/RakNet/SHA1.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/21c8232d07cb__SHA1.cpp",
+      "sha256": "d5bec83294524e62cd6a40996e04f784d257283c5741d2b87beb316462898a9b",
+      "size": 6894
+    },
+    {
+      "path": "jni/vendor/RakNet/SHA1.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ce3e36c53ec0__SHA1.h",
+      "sha256": "7c4f37259898531ddb8892bd715f0bf582d3784b922e1df089fb384e7cdd7742",
+      "size": 2470
+    },
+    {
+      "path": "jni/vendor/RakNet/SimpleMutex.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7dc12b1a15a9__SimpleMutex.cpp",
+      "sha256": "2fd1301eb9301f00066ab01d349a51999cc047029b544aab8e579eebf5f3465b",
+      "size": 2167
+    },
+    {
+      "path": "jni/vendor/RakNet/SimpleMutex.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/98adfa8fe6f8__SimpleMutex.h",
+      "sha256": "a321bffaebff088d2d95183f1c286a3fce14533e46aa11145abdba845ec84ac3",
+      "size": 1841
+    },
+    {
+      "path": "jni/vendor/RakNet/SimpleTCPServer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d7e0cbb69a95__SimpleTCPServer.h",
+      "sha256": "9884fa4e1d9f5e559f88b7a777b1d69a7c3d15216918ac74371d251cb445d6cc",
+      "size": 2883
+    },
+    {
+      "path": "jni/vendor/RakNet/SingleProducerConsumer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b394f10b966a__SingleProducerConsumer.h",
+      "sha256": "2daefc3a3864ffc90d3b1b198bfb82d8b22e967f4fe8e257f5fcbcd74d622f87",
+      "size": 10803
+    },
+    {
+      "path": "jni/vendor/RakNet/SocketLayer.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ed24cac18678__SocketLayer.cpp",
+      "sha256": "d9427066e62c31f8f4a9b6416927d6299907babe62babbe656cc5aa6f01dfbdd",
+      "size": 18017
+    },
+    {
+      "path": "jni/vendor/RakNet/SocketLayer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/37ee07cacd35__SocketLayer.h",
+      "sha256": "3a7a8c0a3ec07a158958bc73cdc6e00ea34172454206380918930040484becf1",
+      "size": 5080
+    },
+    {
+      "path": "jni/vendor/RakNet/StringCompressor.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/63d904b480fe__StringCompressor.cpp",
+      "sha256": "0a351224e6dca129e316cde5f6f97965fb6c4a86cb2e7224186dc5ec8adcd029",
+      "size": 5791
+    },
+    {
+      "path": "jni/vendor/RakNet/StringCompressor.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/188fea688f13__StringCompressor.h",
+      "sha256": "80d8f32e91d9ba381ef46efbf00ee65fdbe3bcdf0f644603c1adaffc2c8aeffb",
+      "size": 4073
+    },
+    {
+      "path": "jni/vendor/RakNet/StringTable.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/36e178e7af1e__StringTable.cpp",
+      "sha256": "db8e6a7173f052e88c8ca4ce3be9bc749ec7549f0d02e3a8049d177d53a7d2f6",
+      "size": 3385
+    },
+    {
+      "path": "jni/vendor/RakNet/StringTable.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/449eee95b5a0__StringTable.h",
+      "sha256": "0a081819377ef84041b70c5d674bc6b1dfecb072d623ea2cb01874ba3f5aea2a",
+      "size": 5091
+    },
+    {
+      "path": "jni/vendor/RakNet/SystemAddressList.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1d83a110beca__SystemAddressList.cpp",
+      "sha256": "346e22c90f0c0a7ad5cc3a9967258003cb8e389f777237057ab36f76ec0a1018",
+      "size": 2623
+    },
+    {
+      "path": "jni/vendor/RakNet/SystemAddressList.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/69b923db1b30__SystemAddressList.h",
+      "sha256": "802981e37723f7291bf744c83648242362d1376f4f2afcbc8ee2a71b4e7a9d58",
+      "size": 1386
+    },
+    {
+      "path": "jni/vendor/RakNet/SystemDatabaseClient.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/25049a89f7d8__SystemDatabaseClient.cpp",
+      "sha256": "f5bb7c80f454be7094fff2306d6fea7c85764c15dd5a229399c3c57fec9d671d",
+      "size": 43
+    },
+    {
+      "path": "jni/vendor/RakNet/SystemDatabaseClient.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/435446e354c6__SystemDatabaseClient.h",
+      "sha256": "5547dada1db9ef67528b176e976ac8a761c306cda3500c0fd53791b19c470347",
+      "size": 87
+    },
+    {
+      "path": "jni/vendor/RakNet/SystemDatabaseServer.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/09cb3593c69a__SystemDatabaseServer.cpp",
+      "sha256": "16f7ec357346701a2c49a4787ac7c0eedfa53b0e6d5e8fb04a73e4c95acef6c0",
+      "size": 43
+    },
+    {
+      "path": "jni/vendor/RakNet/SystemDatabaseServer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/36bcf6e78741__SystemDatabaseServer.h",
+      "sha256": "982b9e9d1be7eea0238c615f7cc26cb8e173969afacc3ba6dbb00eb741868bb4",
+      "size": 87
+    },
+    {
+      "path": "jni/vendor/RakNet/TCPInterface.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/582e8db0b774__TCPInterface.cpp",
+      "sha256": "8804dd1e0fcdb2442ffbd64549c65c57a5c5fe282aa229ddb2e6f294d40f0e44",
+      "size": 13140
+    },
+    {
+      "path": "jni/vendor/RakNet/TCPInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a54189da223e__TCPInterface.h",
+      "sha256": "6eefac13bf7acf5489cd118d9e25764763bd049fc4463f2bde3ff9071ed28972",
+      "size": 3245
+    },
+    {
+      "path": "jni/vendor/RakNet/TableSerializer.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/77cd95cef753__TableSerializer.cpp",
+      "sha256": "2bc1e6cef16cbffdc8af451d549852ca4b99f5fe291b4196b97081db34fbecee",
+      "size": 4297
+    },
+    {
+      "path": "jni/vendor/RakNet/TableSerializer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3c945ab4f7d4__TableSerializer.h",
+      "sha256": "e455d11368985c7ede820034c134a20df781a1559c69928deabc46539ab3e664",
+      "size": 6086
+    },
+    {
+      "path": "jni/vendor/RakNet/TelnetTransport.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6739a65999bb__TelnetTransport.cpp",
+      "sha256": "d932f84650bff3542fcc8f38e5b80b61a51093d7fe06851bcc0449bab1ee7c35",
+      "size": 6567
+    },
+    {
+      "path": "jni/vendor/RakNet/TelnetTransport.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c7085d85d269__TelnetTransport.h",
+      "sha256": "8e34ed83c5b2fcf533f70af48e48d10d8fe1e33898b813e94e35b748284d0b1b",
+      "size": 2196
+    },
+    {
+      "path": "jni/vendor/RakNet/ThreadPool.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2009a8339a86__ThreadPool.h",
+      "sha256": "0bd888ec8e03de0063e2c563a7b5f38a0e3be701a2a46f93c7a30b95f578b295",
+      "size": 12326
+    },
+    {
+      "path": "jni/vendor/RakNet/TransportInterface.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/765b1f6c0cc0__TransportInterface.h",
+      "sha256": "969fa1b42b459ad90811b07244f8790bfb106f79ed37efd7a48e841fdef7a19b",
+      "size": 3907
+    },
+    {
+      "path": "jni/vendor/RakNet/Types.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/63782d840bbb__Types.h",
+      "sha256": "7f565b98262c8ad80ae12a2cbc0823b6a64a07bb3381b296879de5df01bbdf76",
+      "size": 15560
+    },
+    {
+      "path": "jni/vendor/RakNet/_findfirst.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/712959eacb3d___findfirst.cpp",
+      "sha256": "cc3d3f27a1038cafec294f1c360e11b6f57513478e1f7fe78d2ba5b3dd49d13e",
+      "size": 2154
+    },
+    {
+      "path": "jni/vendor/RakNet/_findfirst.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/02a6b37c857c___findfirst.h",
+      "sha256": "6f60d0a3c1c3aac9ebeb32e35f2e277c818e69a01e5e6badcc664da60358eba7",
+      "size": 1380
+    },
+    {
+      "path": "jni/vendor/RakNet/multiplayer.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/789922f0cbb8__multiplayer.h",
+      "sha256": "cc659a62bef132f65b4f43c15b58a5e60897b8e65177bf4abdcc67aa61186605",
+      "size": 17071
+    },
+    {
+      "path": "jni/vendor/RakNet/rakserver.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b5c02093ce02__rakserver.cpp",
+      "sha256": "1be26052192504f62f16cd09b308c1d555ac245ec0cdfeb8c7ab3692239393f2",
+      "size": 17068
+    },
+    {
+      "path": "jni/vendor/RakNet/rijndael-boxes.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/91d3e47541ef__rijndael-boxes.h",
+      "sha256": "2b1ef385a4f229d21800ecdba3793c116e1f544ee840518682147175d9292051",
+      "size": 78545
+    },
+    {
+      "path": "jni/vendor/RakNet/rijndael.cpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/949b9a3e77c0__rijndael.cpp",
+      "sha256": "116bbef4723e97e7a5d685fbd61604663e88d5d6b55ebcc18f59e4ca7f1795ef",
+      "size": 22491
+    },
+    {
+      "path": "jni/vendor/RakNet/rijndael.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a812b68312b1__rijndael.h",
+      "sha256": "255006a19e638927cfa02d03773914181929cede18a74464c805cd5e943b7b9a",
+      "size": 4614
+    },
+    {
+      "path": "jni/vendor/RakNet/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2d6e76d5323d__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/vendor/nlohmann/json.hpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c877ed0f75e8__json.hpp",
+      "sha256": "dac383b92a8cf38b66bf54e54f5880776ed2a0517a14e00de7586139d2bc5bc2",
+      "size": 953426
+    },
+    {
+      "path": "jni/vendor/nlohmann/json_fwd.hpp",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5603d5a207e7__json_fwd.hpp",
+      "sha256": "cd823b47c5ae0962ba69532fab33547458922cebbee8ece9e3ff08984317ecd2",
+      "size": 6656
+    },
+    {
+      "path": "jni/vendor/nlohmann/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/adabff0d5c03__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/vendor/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/370731ec3591__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jni/xorstr.h",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c3ea360f1403__xorstr.h",
+      "sha256": "4c2bdf41b2727a36be06ce5a8ce810003a6564fc4cc47c114f41800f0ff4083e",
+      "size": 3938
+    },
+    {
+      "path": "jni/прочитай.txt",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/883e953d035f__.txt",
+      "sha256": "3555ebc0c9151ad500a39eb814631607faa5c47850a69749287a739eca2c784a",
+      "size": 128
+    },
+    {
+      "path": "jsons/client-jsons.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/42e82051794d__client-jsons.zip",
+      "sha256": "3e836b8f0a6234de639722ce7fd8b4d0fa04dd6a9bb38239fbcadd34f0ba54c2",
+      "size": 380021
+    },
+    {
+      "path": "jsons/en/client-jsons.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a1c1d1a7bc4c__client-jsons.zip",
+      "sha256": "ed4d3510928bf6c2ed39d5038135fa98da6b368ba0767db9db5b9ad7d59813fd",
+      "size": 332756
+    },
+    {
+      "path": "jsons/pt-br/client-jsons.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f895ce9b9d4a__client-jsons.zip",
+      "sha256": "b3fa0d9d985facf6851d7b9ad1b399aeace737ef2e0ceff2c829d58de5aa8ce8",
+      "size": 332772
+    },
+    {
+      "path": "mesh/BugFix.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5906770e51c4__BugFix.bpc",
+      "sha256": "5d88bc48efa61cd3c07c71e14f82f5a9cb4fb65dbafa3ddf11b430e9c51aa35d",
+      "size": 547566
+    },
+    {
+      "path": "mesh/DLC_PortJob.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ede953bd3154__DLC_PortJob.bpc",
+      "sha256": "08380767d9d117d2445583aea67e65f2ee91a0f2a47ba3c83579ef5e6a9c4109",
+      "size": 8767967
+    },
+    {
+      "path": "mesh/Event_9may26.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d85c329e22a0__Event_9may26.bpc",
+      "sha256": "9a66aed45377aed04eb36f09dd3139ef6aeaca870a459e039747ae2c48c06553",
+      "size": 1095247
+    },
+    {
+      "path": "mesh/Event_BP23_tfs.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/53e4edff42e9__Event_BP23_tfs.bpc",
+      "sha256": "43eb6abc7a39bf8675f70ad32d5962b547d13593e956cd0a969108166fffe172",
+      "size": 682191
+    },
+    {
+      "path": "mesh/Event_BP27.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c1d35bb46e47__Event_BP27.bpc",
+      "sha256": "7792a16963e227f5c0f9de34adb1969cad7e25642c11ed545d39a65459b2dd80",
+      "size": 628495
+    },
+    {
+      "path": "mesh/Event_BP28.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cb0b17f81670__Event_BP28.bpc",
+      "sha256": "50a3507db5929cc06bf84a4854cc78ea9037ac0a52ccd824d113e866a49c0beb",
+      "size": 473076
+    },
+    {
+      "path": "mesh/Event_BP29.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e9cc70f28fdd__Event_BP29.bpc",
+      "sha256": "1546ff4bb19f6294450983330a84953d7499c685d0122063d247347394909c91",
+      "size": 404330
+    },
+    {
+      "path": "mesh/Event_BP30.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/67ea3b0206e3__Event_BP30.bpc",
+      "sha256": "648b114e53359e8b06d8756ee3e4341eb9c81b10b4d7bcbad5ae9d4c98f8adf1",
+      "size": 617824
+    },
+    {
+      "path": "mesh/Event_Grom.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bf2803b88d01__Event_Grom.bpc",
+      "sha256": "8bd6984157c6d99015445bb36ea151debc9b47ffeda07c0e9092aa166ad8b23a",
+      "size": 350424
+    },
+    {
+      "path": "mesh/Event_H25.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/649ff69980ef__Event_H25.bpc",
+      "sha256": "1628792b75c25c14b25f33a36bc1e4e774c56d82bb091bdfa2e55224957a5dd3",
+      "size": 19129987
+    },
+    {
+      "path": "mesh/Event_H25_Old.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/61291cce97bd__Event_H25_Old.bpc",
+      "sha256": "39a84b501037c30e2eb9bd1918455e39c12e2cf138e528a62b2627e5f7570f1f",
+      "size": 3133024
+    },
+    {
+      "path": "mesh/Event_NY26.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e28fd9afd8eb__Event_NY26.bpc",
+      "sha256": "4c6ceda4f922945708e6df018919bc8fb05b0d532b20f14ecb215e3fc9fd46dc",
+      "size": 32698688
+    },
+    {
+      "path": "mesh/Event_NY26_Old.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c920a914f569__Event_NY26_Old.bpc",
+      "sha256": "2b84cb0d961406fc1537adc68956cf8ad16293e55e916bcbabf2b4a4293baf7b",
+      "size": 18366502
+    },
+    {
+      "path": "mesh/Event_Quest1.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/eac7f00647a6__Event_Quest1.bpc",
+      "sha256": "db12c28471d2bda1ba5f04f6bdc54e0638180afdde1e7141141b28407ac88263",
+      "size": 4104818
+    },
+    {
+      "path": "mesh/Event_Quest2.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bf5b9592903b__Event_Quest2.bpc",
+      "sha256": "57a2fba5af887cf3e3a1b56c1a8a2eec9fdb1e7b4a900131dc15dbbbe84605e0",
+      "size": 25694305
+    },
+    {
+      "path": "mesh/Event_Quest3.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2f50070ef88d__Event_Quest3.bpc",
+      "sha256": "f2a500916e4f157dbebdc379461c73971a2e3abc11295c753c46994391690d28",
+      "size": 640778
+    },
+    {
+      "path": "mesh/Event_Quest_Port_Old.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/78291f343142__Event_Quest_Port_Old.bpc",
+      "sha256": "5cbad5b1389d4c8f83f8351e832e990507de181048b22c86efd848ccaf9bf433",
+      "size": 53573
+    },
+    {
+      "path": "mesh/Event_Season1.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5ef23026cbf7__Event_Season1.bpc",
+      "sha256": "e6327e8f7ee02f21b5502ef11bdcced7f9d5588090d3955cc816e6a181e76246",
+      "size": 117784
+    },
+    {
+      "path": "mesh/Event_Season4.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f05d21ab6b3b__Event_Season4.bpc",
+      "sha256": "43fd044a2af864020420af19ab19362b8b735ec47436f706aac0fba0b5c2ffef",
+      "size": 8208997
+    },
+    {
+      "path": "mesh/Event_Season5.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/94816bd181bb__Event_Season5.bpc",
+      "sha256": "6e6a78104fe274f8c1515ed546ea022480f11e03ccda077ed7ecfc05b0f12d7b",
+      "size": 928749
+    },
+    {
+      "path": "mesh/Event_Snow2025.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/88964029369a__Event_Snow2025.bpc",
+      "sha256": "07e52a77ed9959b6c7a3e28210321846f1ea6d4e0788bee5f7b6790aa1e096be",
+      "size": 1406068
+    },
+    {
+      "path": "mesh/Event_Snow2025_VA.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/593ec00e4431__Event_Snow2025_VA.bpc",
+      "sha256": "98867d28b9d6c31b19d16792c1e2f9250d4537f1d198d39316417524e707cf10",
+      "size": 1150317
+    },
+    {
+      "path": "mesh/Event_Valentin26.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c337275a8d14__Event_Valentin26.bpc",
+      "sha256": "412d41ac0546d9732bb0030dcf94d57d4f279430c38020bdea3a06502382d3d4",
+      "size": 2562051
+    },
+    {
+      "path": "mesh/Event_Valentin26_Old.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/81822a6637ef__Event_Valentin26_Old.bpc",
+      "sha256": "0ae2174542865db223ed226efdba7571623327b16aef35641b1db0de1f346fa5",
+      "size": 24213
+    },
+    {
+      "path": "mesh/Event_World_Cup.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d0b9d87eecca__Event_World_Cup.bpc",
+      "sha256": "930aedd511e58b14b32f66e0cd18dbb8dd1372b1c0549fed2c6658c949c4c9e9",
+      "size": 92861
+    },
+    {
+      "path": "mesh/FTUE.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d76a156a0be5__FTUE.bpc",
+      "sha256": "c28e3d928777976232789636ee37a5374f7452e5341940453d3a312727624368",
+      "size": 2496
+    },
+    {
+      "path": "mesh/Gun_store.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d81d9fd48e98__Gun_store.bpc",
+      "sha256": "256cfe61d1dc7d2acb62105ba438d737a98461b14f9fd18b4b7818a34c62732c",
+      "size": 3963077
+    },
+    {
+      "path": "mesh/Interiors.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/45f021d228bd__Interiors.bpc",
+      "sha256": "b6dcc88a37e62d7b4d5f85893de72d9f2e703a6e8c14582f578cee2dcee241fe",
+      "size": 5718747
+    },
+    {
+      "path": "mesh/Level_Garel.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/40d52931b89c__Level_Garel.bpc",
+      "sha256": "d450f1c3a9654a510a31b4587b8ea35a72f492984b5fd3e5c1ea5c35d298ec68",
+      "size": 153723955
+    },
+    {
+      "path": "mesh/Revert_NY26.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/71b36336a398__Revert_NY26.bpc",
+      "sha256": "60d0298f712c7fea7b7e762ade01bbe35e29c5113bc00e4df696f2fa6f395ddd",
+      "size": 3629374
+    },
+    {
+      "path": "mesh/Roads3-0.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/90382abf8901__Roads3-0.bpc",
+      "sha256": "be7ab4ef33dcff38b8e7b26683964de6f3738f001f9b9c26c8e4981eff0fcaf1",
+      "size": 266447172
+    },
+    {
+      "path": "mesh/br_accessories_01.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bdc6d4a5d7ff__br_accessories_01.bpc",
+      "sha256": "6d9b015d65c293afddd57749659e36283e70af057b42092175bb26e166a393cc",
+      "size": 13693557
+    },
+    {
+      "path": "mesh/br_anim.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/12cb689b88b0__br_anim.bpc",
+      "sha256": "9a5f0be2b2a831f4de2edfec4caf81bff09a0a6f0338e92d01a0374003baef83",
+      "size": 3799095
+    },
+    {
+      "path": "mesh/br_bp_events.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ebe3df9ee367__br_bp_events.bpc",
+      "sha256": "25b97ab15c6531ee774dd2e8604a97a1947964404f751e77a47b6f438f96ccab",
+      "size": 15638065
+    },
+    {
+      "path": "mesh/br_cars_01.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/1d30f4f6dbad__br_cars_01.bpc",
+      "sha256": "a0967aad373e5d431c7e095fbdad256f3ecf285cbd025c8d56dd18e75b1e8425",
+      "size": 302469908
+    },
+    {
+      "path": "mesh/br_collision.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0d6ba04604f5__br_collision.bpc",
+      "sha256": "b35cb138658b81f2c8c3b81203f07e767100900d07bd35b628ee922cb8a6edf3",
+      "size": 35384610
+    },
+    {
+      "path": "mesh/br_common.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f2617349282a__br_common.bpc",
+      "sha256": "6e5c8fafe3c5ff3120719e76fff70f28cfc1d0c4a4c61be08a9c300aafd4b554",
+      "size": 39017
+    },
+    {
+      "path": "mesh/br_hotfix.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6c617cc268ab__br_hotfix.bpc",
+      "sha256": "fdec60abb2daabce6a7ff0786adff4ac31aeed45fcfa0534ddcd4c84a236ecf8",
+      "size": 115314013
+    },
+    {
+      "path": "mesh/br_legacy_smp.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b3cab8867130__br_legacy_smp.bpc",
+      "sha256": "23e623022d45bf11257572ca2342aa02607af2b626651cee2390d1d4b5c5f72b",
+      "size": 856942
+    },
+    {
+      "path": "mesh/br_map_00.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c022cb1824c0__br_map_00.bpc",
+      "sha256": "e62f45423e20a7b43087e33344b23c87cd5ffa8157c551bdce59da47ec19335f",
+      "size": 92263411
+    },
+    {
+      "path": "mesh/br_map_01.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/eb55e55390ae__br_map_01.bpc",
+      "sha256": "e12b041693ac359b8ae1521a5b2a61da1b74419a1762bda86d7fe0def4782ca2",
+      "size": 149333610
+    },
+    {
+      "path": "mesh/br_map_02.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/649cce7145fe__br_map_02.bpc",
+      "sha256": "97d6f35ea8de19963f261935e11ae6d4e35f7c4ff16be8cef3ad27f8c740afd3",
+      "size": 232634322
+    },
+    {
+      "path": "mesh/br_map_winter.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ad856b4e5ff5__br_map_winter.bpc",
+      "sha256": "57bb21a26efc0c66eeb82c3de01c839029ea21f4a94f8334309e96ad969f8528",
+      "size": 53604179
+    },
+    {
+      "path": "mesh/br_racetrack.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0cacb9980114__br_racetrack.bpc",
+      "sha256": "4f21ea9d10698e75a2bb93ed69e601558cd773c55b623df88a71c2e18ca96499",
+      "size": 24209174
+    },
+    {
+      "path": "mesh/br_skins_01.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/032c995c5261__br_skins_01.bpc",
+      "sha256": "327e30dbcfe9c68fd045b0c2f361bb3bd87c72455e7bb9e5b7ab8d73fa3e666c",
+      "size": 136136641
+    },
+    {
+      "path": "resources/images/accessories/img_event_item_9may.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bf49b2cae803__img_event_item_9may.zip",
+      "sha256": "68ffdc6ca919173d7f8e609c6c2f51bf6bad4872740a472f97719c31457697dc",
+      "size": 226146
+    },
+    {
+      "path": "resources/images/accessories/img_vinyl_9may.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0f77b5e33ca2__img_vinyl_9may.zip",
+      "sha256": "7e9a142967c961eddda1ba4365d80fdb6d6ba5dc1edac625c49f04a026e8fca7",
+      "size": 173108
+    },
+    {
+      "path": "resources/images/backgrounds/bg_start_screen.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e595fcbb043e__bg_start_screen.zip",
+      "sha256": "affd7975693543fcdb00274b8768d8468d84dc9c369aacd5793b66de514d10f1",
+      "size": 2745966
+    },
+    {
+      "path": "resources/images/pictures/img_100378.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/35cff53a814a__img_100378.zip",
+      "sha256": "27dec249b89679eab0aefaaed74339c6a9bdf66101ef897ef8e647b697cecf5e",
+      "size": 219628
+    },
+    {
+      "path": "resources/images/pictures/img_case_event20.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/af5277f2d70f__img_case_event20.zip",
+      "sha256": "508ac44870bf977dc107d3f1a7c659781732309ca00870121e8b784555765653",
+      "size": 494179
+    },
+    {
+      "path": "resources/images/pictures/img_case_event21.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0cbe70f1c812__img_case_event21.zip",
+      "sha256": "54698733a9295dc37ce7292b28d19b1551c935178365e8c359d0723dea229339",
+      "size": 483200
+    },
+    {
+      "path": "resources/video/launcher.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0123d3b1d56c__launcher.zip",
+      "sha256": "b868b9077d85c02be5f569b1324568c7343c38411e9471986b00fdf8f89fef58",
+      "size": 43958731
+    },
+    {
+      "path": "resources/video/launcher_video.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fb565bcef3e2__launcher_video.zip",
+      "sha256": "b868b9077d85c02be5f569b1324568c7343c38411e9471986b00fdf8f89fef58",
+      "size": 43958731
+    },
+    {
+      "path": "resources/video/video.zip",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f9049583aa2b__video.zip",
+      "sha256": "27e1d9bb834dd8d58c46f8d8bd2fc3243f36e59e07efe83769a77c127bd60962",
+      "size": 312848244
+    },
+    {
+      "path": "textures/BugFix.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/69906867ecf4__BugFix.astc.bpc",
+      "sha256": "55096ce95d9085f4856515cd813765adf15ec38da72dc0026d3b0aedcd3658b8",
+      "size": 130534
+    },
+    {
+      "path": "textures/BugFix.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c8f5b9414b51__BugFix.astc.bpc.tmb",
+      "sha256": "32861bb4ad21774a51fb4877058ebff54dc8bdae4dc795aef3203f64de3eab1c",
+      "size": 943
+    },
+    {
+      "path": "textures/Characters.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/25b283c8c614__Characters.astc.bpc",
+      "sha256": "34be757ed7d221f8dbd4e812306b0cf537b1292eb764a738a67dd3eaa2a03f94",
+      "size": 15210119
+    },
+    {
+      "path": "textures/Characters.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4746fab8de9a__Characters.astc.bpc.tmb",
+      "sha256": "eda2804b96eb2362f7359e5b2c53ff29fd5dd63a4a9e830434f1b0a7f6bfb89d",
+      "size": 25329
+    },
+    {
+      "path": "textures/DLC_PortJob.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0616f2f90b10__DLC_PortJob.astc.bpc",
+      "sha256": "b9811477172b00c673d1fd02e5c48dc37d5b773162df49e28d023aeb8b7a258e",
+      "size": 3780038
+    },
+    {
+      "path": "textures/DLC_PortJob.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/27eeb2ea666c__DLC_PortJob.astc.bpc.tmb",
+      "sha256": "f61501cd2e1d5fc4dac754576cd409112684a4a27fc9a0fdd2b825cfe29fdc1c",
+      "size": 9743
+    },
+    {
+      "path": "textures/Event_BP23_tfs.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/65e1efd4812e__Event_BP23_tfs.astc.bpc",
+      "sha256": "3b0085a4d0d1de42b186be9abf67b8f1b04ab90ca5fd8951f80781d2373a0659",
+      "size": 704072
+    },
+    {
+      "path": "textures/Event_BP23_tfs.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/58e4c21e4e82__Event_BP23_tfs.astc.bpc.tmb",
+      "sha256": "e219fb937e3ece271be410f3a2cab226e00849a26df2cce5f68269e34184bf23",
+      "size": 2062
+    },
+    {
+      "path": "textures/Event_BP27.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/07dd669e6a77__Event_BP27.astc.bpc",
+      "sha256": "f22cc003c9e9c45e497cc47f18facaf3c62cdba82484cb57f1555952af32e7b9",
+      "size": 770105
+    },
+    {
+      "path": "textures/Event_BP27.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/840b0b53f021__Event_BP27.astc.bpc.tmb",
+      "sha256": "b9453a33984e00c6e17c7802a1b0f8fc67da60a1874dff14730f3279e26cbfd9",
+      "size": 4185
+    },
+    {
+      "path": "textures/Event_BP28.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f383d629d449__Event_BP28.astc.bpc",
+      "sha256": "aade85d61918fd8f8f4f8260406e5993c7c1a4afa8400c2ebb8064827ec7b6f6",
+      "size": 532538
+    },
+    {
+      "path": "textures/Event_BP28.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0b8ec840568d__Event_BP28.astc.bpc.tmb",
+      "sha256": "8a79d619f4d130b7d5b94167054d6877d88bc592575afc6ccf4eb8e19582343b",
+      "size": 2484
+    },
+    {
+      "path": "textures/Event_BP29.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7dd4cd8faafb__Event_BP29.astc.bpc",
+      "sha256": "702b850ea30fa6040f334912c1d8dc41c456a133d6ac2b856c09157417d72d18",
+      "size": 484665
+    },
+    {
+      "path": "textures/Event_BP29.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/75464c1f668f__Event_BP29.astc.bpc.tmb",
+      "sha256": "02ab574a023d3f68b4ed7612f9591ace4ed888a3a24c932a815fa5cdc927f38a",
+      "size": 2198
+    },
+    {
+      "path": "textures/Event_BP30.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cecc73ef6fb3__Event_BP30.astc.bpc",
+      "sha256": "fb6e029c6c8b133e60f1d3b3f971c6e187cd6f0320829759d4711b284ce9f3aa",
+      "size": 765857
+    },
+    {
+      "path": "textures/Event_BP30.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c7fd177200b1__Event_BP30.astc.bpc.tmb",
+      "sha256": "6f4a6c97b2490fc41fdd7d391b7fca47ce0321e60e683a51409867b715c562c8",
+      "size": 4965
+    },
+    {
+      "path": "textures/Event_Grom.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/383c82ddd66a__Event_Grom.astc.bpc",
+      "sha256": "18b8f377ee77dd0a7e59871bb4a293644595d0a1175db9866904d30a36146a70",
+      "size": 534629
+    },
+    {
+      "path": "textures/Event_Grom.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0a9ddcee5db5__Event_Grom.astc.bpc.tmb",
+      "sha256": "cc86f13d748dd3e425944d0ff9e869b4ba67173880bc8699bd6489aa7b4ddc25",
+      "size": 2003
+    },
+    {
+      "path": "textures/Event_H25.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/43e8c327b650__Event_H25.astc.bpc",
+      "sha256": "19904349f0ca0c060ae37c9bafff14534d29f3a78f95819657bb063d3bd851de",
+      "size": 9871717
+    },
+    {
+      "path": "textures/Event_H25.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d877c1e16fe7__Event_H25.astc.bpc.tmb",
+      "sha256": "8b4245fcdcf5af10b780a2ea3494c3474c312b9a96771b76880909284b8c4b5d",
+      "size": 20132
+    },
+    {
+      "path": "textures/Event_NY26.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/68bd97e9e669__Event_NY26.astc.bpc",
+      "sha256": "9c6551dd13bc6a26da00b68365a4ed82ad74094eb39f13211ce1bb051468d82d",
+      "size": 40535111
+    },
+    {
+      "path": "textures/Event_NY26.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/3066c5c4abb7__Event_NY26.astc.bpc.tmb",
+      "sha256": "64deb581f812fdcb8a113baeea418509cc77eca599cb379df5579eef06b1285b",
+      "size": 49972
+    },
+    {
+      "path": "textures/Event_Quest1.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4c14662e35a9__Event_Quest1.astc.bpc",
+      "sha256": "569f679e9337b52c4b64c3f1140fc75c24c6bd4d50e4cf1807991877400d598e",
+      "size": 2262312
+    },
+    {
+      "path": "textures/Event_Quest1.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/af2703ad627f__Event_Quest1.astc.bpc.tmb",
+      "sha256": "06f3c22a28e8e6e578a09404cf4ee0bcd0cf96dccb0ad9468399ee4d9a101ee0",
+      "size": 5307
+    },
+    {
+      "path": "textures/Event_Quest2.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f17d5b1638b9__Event_Quest2.astc.bpc",
+      "sha256": "c6e733d0e886200b17ba400b451a5accf452d920e150b30e407cb1a6a33ad3c3",
+      "size": 11665799
+    },
+    {
+      "path": "textures/Event_Quest2.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/fe1e5a4ce91d__Event_Quest2.astc.bpc.tmb",
+      "sha256": "425b4947170d021ed23f7a1915d7aba8e6d1742710ea12714e29d09187f12e57",
+      "size": 35130
+    },
+    {
+      "path": "textures/Event_Quest3.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8e953be981c8__Event_Quest3.astc.bpc",
+      "sha256": "90b304a1c6d1ec9dc0df7421ee70dc1951d19752a85dbfe359411fe398369d96",
+      "size": 329013
+    },
+    {
+      "path": "textures/Event_Quest3.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cddcdd931fbe__Event_Quest3.astc.bpc.tmb",
+      "sha256": "6196fc278316f1f99f091efea30b0a48533f99881f9cdda957a51c2e72786876",
+      "size": 3277
+    },
+    {
+      "path": "textures/Event_Season1.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/dd59479f446a__Event_Season1.astc.bpc",
+      "sha256": "9f9e58c821e87a542e32ef4076802c0a77def790df1c9e7f14aeece7dfe08809",
+      "size": 192981
+    },
+    {
+      "path": "textures/Event_Season1.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/539456f4985e__Event_Season1.astc.bpc.tmb",
+      "sha256": "f9d90a53e2306efb9a28f6530ce0b2780249d3b2ea5eea0edfc8df48a0364490",
+      "size": 679
+    },
+    {
+      "path": "textures/Event_Season4.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/5ccb28db5851__Event_Season4.astc.bpc",
+      "sha256": "9bcd2b890b1dc9f1c828ce0fb4be9becb4bf1c0f6ee4982d8db58384d50fa710",
+      "size": 724610
+    },
+    {
+      "path": "textures/Event_Season4.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2dd2f19e7d71__Event_Season4.astc.bpc.tmb",
+      "sha256": "b437216f57b035fa255596de2250f0689ad599616c0020501804d54cdd402c16",
+      "size": 2285
+    },
+    {
+      "path": "textures/Event_Season5.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6dedcc188811__Event_Season5.astc.bpc",
+      "sha256": "23d6cc87769bf288a1cf2eeb157303c3c907d3d4f1cd8ea3411bfe0a105c33d7",
+      "size": 1107929
+    },
+    {
+      "path": "textures/Event_Season5.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ccf4955698f4__Event_Season5.astc.bpc.tmb",
+      "sha256": "c1dd6f43ed87054e329b5c9c437cdd4585be416089cb1fb4bb4ea8dcf3789bbf",
+      "size": 3896
+    },
+    {
+      "path": "textures/Event_Snow2025.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4040052ac7d4__Event_Snow2025.astc.bpc",
+      "sha256": "94c30a5c1f45b58226436749f7b6a7850fe19287761baa4490821072c0f326b8",
+      "size": 46302604
+    },
+    {
+      "path": "textures/Event_Snow2025.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f79f9f957a3b__Event_Snow2025.astc.bpc.tmb",
+      "sha256": "1ecd7761ab5c39d5a2c376138e5410d2210c1ae50f48c45c821f021dcf944bef",
+      "size": 93308
+    },
+    {
+      "path": "textures/Event_Valentin26.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/bc5e2a437235__Event_Valentin26.astc.bpc",
+      "sha256": "f2aa387d5bc03ee1c5d46eb385adb570c23e1b30fb16f5174f3c9390c5d02a0f",
+      "size": 1250346
+    },
+    {
+      "path": "textures/Event_Valentin26.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9b8b0d5a0fd0__Event_Valentin26.astc.bpc.tmb",
+      "sha256": "53aea316faec955c5cfbc64b133c219a776003e036a29d80b3858e1488348f65",
+      "size": 2373
+    },
+    {
+      "path": "textures/Event_World_Cup.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/31e61273c20d__Event_World_Cup.astc.bpc",
+      "sha256": "b0e975367871a4f7cbe65bbb5f6d423436b7553929fcd3a827efd45ab02ba24b",
+      "size": 79807
+    },
+    {
+      "path": "textures/Event_World_Cup.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/28bd280dfa31__Event_World_Cup.astc.bpc.tmb",
+      "sha256": "b4ec7715ade05fa01f9f315e44138ccf3457698f2ef5e56e89f77e54a167bce9",
+      "size": 701
+    },
+    {
+      "path": "textures/Gun_store.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d08d7a0d306e__Gun_store.astc.bpc",
+      "sha256": "62c22fd6b567c076a047341106a6de5a9881db05876710bffa03bdd2a81e716a",
+      "size": 4441422
+    },
+    {
+      "path": "textures/Gun_store.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/de58197e1ce3__Gun_store.astc.bpc.tmb",
+      "sha256": "c02a697ad7c392621767d5b66a849dd9447bd484fbd57b27e0ec0b59aa61bd0a",
+      "size": 9904
+    },
+    {
+      "path": "textures/Interiors.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/7cce30285606__Interiors.astc.bpc",
+      "sha256": "eb3915462fa50f51ad27ad0ca7ae6f222e6efbb552d8ee0f94df48f6a34f6203",
+      "size": 29082113
+    },
+    {
+      "path": "textures/Interiors.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/75c5150f3dd5__Interiors.astc.bpc.tmb",
+      "sha256": "8eb7f3a547e33e3e5b7b94409b1b53810f52364adba50a60f4f1da915ba78f57",
+      "size": 10017
+    },
+    {
+      "path": "textures/Level_Garel.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/41f0b9a32316__Level_Garel.astc.bpc",
+      "sha256": "7fee152cdb2eeb377154020b447c9c8985915dc32ec0c68d55f94aa508cfe596",
+      "size": 35503254
+    },
+    {
+      "path": "textures/Level_Garel.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/877b5a98dd4c__Level_Garel.astc.bpc.tmb",
+      "sha256": "c61cf587407304a022e3e96d24e81396da202c06d59f1b59bcee767899c00005",
+      "size": 71547
+    },
+    {
+      "path": "textures/Roads3-0.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d7c3a97ba355__Roads3-0.astc.bpc",
+      "sha256": "33f2286af9c175adb37268d2c1530b3d2713b8c54b604268dd5e8e2ee24efbf7",
+      "size": 108029646
+    },
+    {
+      "path": "textures/Roads3-0.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/0ea00e6c756d__Roads3-0.astc.bpc.tmb",
+      "sha256": "4577f21495e092547b58464f01d5f26d41b69db0991c85c720ac0ac6e7f1abae",
+      "size": 730717
+    },
+    {
+      "path": "textures/br_bp_events.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/730bb48aad9f__br_bp_events.astc.bpc",
+      "sha256": "238fee9341cd44b6836fd07061da191f0a3631a7e2e7d2b8b83b9bc73dea1865",
+      "size": 22563569
+    },
+    {
+      "path": "textures/br_bp_events.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8026c0662ffc__br_bp_events.astc.bpc.tmb",
+      "sha256": "d71bd936f30934e32fe7a3e4fbed33e019e6c98b68d1910b75df9b0793a5b04f",
+      "size": 55496
+    },
+    {
+      "path": "textures/br_tex_01.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/77fee3e08fe0__br_tex_01.astc.bpc",
+      "sha256": "cbd27246b15b5e208d74fc5d3bc80ecab37673cef70dd1f65ced2bafc5503132",
+      "size": 156474845
+    },
+    {
+      "path": "textures/br_tex_01.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a0ac07bef9b8__br_tex_01.astc.bpc.tmb",
+      "sha256": "640cc9f15760564024bd8926a7ce119551db6c92537c862a7f573d6ac4b41c7a",
+      "size": 1320033
+    },
+    {
+      "path": "textures/br_tex_02.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e4b3894e81d2__br_tex_02.astc.bpc",
+      "sha256": "98716659e4df7fb21894d23d47b7027a3b28eb30e5fd0abacdd85ce632f8b835",
+      "size": 54785007
+    },
+    {
+      "path": "textures/br_tex_02.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/08d7f5df40c4__br_tex_02.astc.bpc.tmb",
+      "sha256": "ccadc968675f625c7653f5eae7871b0c25404ee42a7774b526b44947da5ec528",
+      "size": 156460
+    },
+    {
+      "path": "textures/br_tex_LOD_01.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/889f99c48b74__br_tex_LOD_01.astc.bpc",
+      "sha256": "4b26638bc8f795e4c9343c498023d78f9c527099bd84057e2fd35774707e5411",
+      "size": 35887379
+    },
+    {
+      "path": "textures/br_tex_LOD_01.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/269a048d15ad__br_tex_LOD_01.astc.bpc.tmb",
+      "sha256": "6f625f8b59af3d4cb427b70bb3697faf2f624a3b00fb62b4f670301e3429dedd",
+      "size": 175177
+    },
+    {
+      "path": "textures/br_tex_acc_01.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/50a3b4f516a6__br_tex_acc_01.astc.bpc",
+      "sha256": "8b7eb0c96669aeab9c791a83b76d5bd174078148f09371b462b627bda3f54beb",
+      "size": 13964229
+    },
+    {
+      "path": "textures/br_tex_acc_01.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2dce078e65b6__br_tex_acc_01.astc.bpc.tmb",
+      "sha256": "5ac5fa5e1d0735cdd32a2c7affaf5ab9a57a7cf636483d8f61b5dd4bc4b143e8",
+      "size": 99075
+    },
+    {
+      "path": "textures/br_tex_cars_01.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/515f0f59938d__br_tex_cars_01.astc.bpc",
+      "sha256": "25144bc0aa6d5d0aa8a2ee0bb652c06a43a4b05e8dc2c13a2163b2a4cbf99c99",
+      "size": 121040090
+    },
+    {
+      "path": "textures/br_tex_cars_01.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/2a6714500c07__br_tex_cars_01.astc.bpc.tmb",
+      "sha256": "674a97acb8bcc92ebe31929569fb5ca51ab3b8ff2205d6e65abf6d6bfc977fa8",
+      "size": 457964
+    },
+    {
+      "path": "textures/br_tex_cars_winter.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/58cc02981e2e__br_tex_cars_winter.astc.bpc",
+      "sha256": "5070eb34a9abae1ec92f9ceb6106de773d93b968e9a4f36a4980710c64630c3a",
+      "size": 2554112
+    },
+    {
+      "path": "textures/br_tex_cars_winter.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8baf628ced89__br_tex_cars_winter.astc.bpc.tmb",
+      "sha256": "bd19d08f230c12e1ad44de3418f9c80b5c3e544125f58d66c9cd85b3c9cc9b6e",
+      "size": 7695
+    },
+    {
+      "path": "textures/br_tex_generic.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/eeeed1d12ea2__br_tex_generic.astc.bpc",
+      "sha256": "7a393199a1a7839e4064014d164f4e5c3bfebe8e511aff9a985dca1ba52bf771",
+      "size": 257368
+    },
+    {
+      "path": "textures/br_tex_generic.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/240fde238c7e__br_tex_generic.astc.bpc.tmb",
+      "sha256": "350f2d96389f3d18e82ae1076f19bad751830b51d7f7e33a57b5e63ae999237c",
+      "size": 16750
+    },
+    {
+      "path": "textures/br_tex_gui.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a1659716ee1e__br_tex_gui.astc.bpc",
+      "sha256": "bf6e4c511b3a1b494929a44d755be1a6d95d4872c26b66e43d5ec3539dfdebf2",
+      "size": 57739219
+    },
+    {
+      "path": "textures/br_tex_gui.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/a74f5fffac51__br_tex_gui.astc.bpc.tmb",
+      "sha256": "76b15eb21e42ab35bc4292239e34c7e659c2244ce2cacef1cb77f48fece33294",
+      "size": 367148
+    },
+    {
+      "path": "textures/br_tex_interiors.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c9ccb6a53ec5__br_tex_interiors.astc.bpc",
+      "sha256": "e9c898007c0023687119f7ecb7d15879bbf539a7ba44245acd356fa9ac2cdf70",
+      "size": 142957969
+    },
+    {
+      "path": "textures/br_tex_interiors.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/ebda32221778__br_tex_interiors.astc.bpc.tmb",
+      "sha256": "50c3c5688ff3eeae2998f3e1da369546bcdef2b04df8365c6f0a90062ce3c3db",
+      "size": 344292
+    },
+    {
+      "path": "textures/br_tex_legacy_smp.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/19dadff98b4a__br_tex_legacy_smp.astc.bpc",
+      "sha256": "71dc745ffa5a87d85ee3a7014af4a18fd570454f997a5a787a090906ed9d4207",
+      "size": 9572244
+    },
+    {
+      "path": "textures/br_tex_legacy_smp.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c6af1e09382c__br_tex_legacy_smp.astc.bpc.tmb",
+      "sha256": "a64c63dfea631ef3b456b60181b9c21574f347697f43446e075d02ae681f381d",
+      "size": 210574
+    },
+    {
+      "path": "textures/br_tex_main.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4b7ad125aed5__br_tex_main.astc.bpc",
+      "sha256": "eff4e2b610b80615bc5185c825dea3e69c6263ab4a1a10bc6e764f57756c8496",
+      "size": 98628779
+    },
+    {
+      "path": "textures/br_tex_main.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/08033693e89f__br_tex_main.astc.bpc.tmb",
+      "sha256": "8a20c3fb7a6787197a0332bb6a293d40f464c5f343ba5808aba736fe1144abb9",
+      "size": 1003495
+    },
+    {
+      "path": "textures/br_tex_map_winter.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/b3e14b3bdd1f__br_tex_map_winter.astc.bpc",
+      "sha256": "269e92027fc4b5e5f06dd1aeb4e4467e784e55c1e477cbd81f0a9373ff86e17d",
+      "size": 30027938
+    },
+    {
+      "path": "textures/br_tex_map_winter.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/695cf50ba2ef__br_tex_map_winter.astc.bpc.tmb",
+      "sha256": "1b6ab2e445f3ee88651b539aacf985cf97cef2013300950e72b48599f48afc1f",
+      "size": 160060
+    },
+    {
+      "path": "textures/br_tex_mobile.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/c2007fdbc8d0__br_tex_mobile.astc.bpc",
+      "sha256": "8c77348d68287bf766f211256aa9af573f9e6f448a48e197b78fbc64fc8f4d2e",
+      "size": 25736194
+    },
+    {
+      "path": "textures/br_tex_mobile.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cc2986d4ad8c__br_tex_mobile.astc.bpc.tmb",
+      "sha256": "af6cf397496752dbf707cc2083cde3af45e630b0bcd717c8d420ba57618d14ea",
+      "size": 375973
+    },
+    {
+      "path": "textures/br_tex_patent.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/f5c7c18a785d__br_tex_patent.astc.bpc",
+      "sha256": "b02a47bceef5907480260e3dc4e09987e286359cbdc7209f3e7437b29bff7d98",
+      "size": 11008771
+    },
+    {
+      "path": "textures/br_tex_patent.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e589062d512a__br_tex_patent.astc.bpc.tmb",
+      "sha256": "1d971aca5aab55eef17817c8fcbfca5203f205c167f4fcf4712fbc2101ca136a",
+      "size": 107582
+    },
+    {
+      "path": "textures/br_tex_racetrack.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/210102d19a92__br_tex_racetrack.astc.bpc",
+      "sha256": "20a7be42fd0cf57917a5bbb422e0c9cd563653000c6e233d6cf55edd8fc7f96e",
+      "size": 15456062
+    },
+    {
+      "path": "textures/br_tex_racetrack.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/4e3b5674b7bf__br_tex_racetrack.astc.bpc.tmb",
+      "sha256": "f0b5c55316cfe49e73fe74d04dfbe8245d5ed264d48ee380cf130c823b25f231",
+      "size": 52815
+    },
+    {
+      "path": "textures/br_tex_skins_01.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/aa81068fbeee__br_tex_skins_01.astc.bpc",
+      "sha256": "23957c67eb06064bdf2a0649ed5e02e3f3040b4b4414698f0e58375c888dff62",
+      "size": 127561889
+    },
+    {
+      "path": "textures/br_tex_skins_01.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/6434a62f5412__br_tex_skins_01.astc.bpc.tmb",
+      "sha256": "4c8c77cf470de2aaa09a146927babe52358840a99791cbb90f624be275491d6f",
+      "size": 496609
+    },
+    {
+      "path": "textures/br_tex_txd.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/120613214659__br_tex_txd.astc.bpc",
+      "sha256": "02ae5e0fae6d97b0292c483e867d88ac9359a7a7cf9693a920017ebb6da31b69",
+      "size": 4734302
+    },
+    {
+      "path": "textures/br_tex_txd.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/888d82203e9d__br_tex_txd.astc.bpc.tmb",
+      "sha256": "ba324b16e3064a0542dfca75de2e479c016877b903e59e983b805266e95a10a0",
+      "size": 125390
+    },
+    {
+      "path": "textures/br_tex_uzniy.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/9c6f61cfdf76__br_tex_uzniy.astc.bpc",
+      "sha256": "fa3773784d0a36472d31b820e41fa762a55be97eee372ee66579246614cc20ca",
+      "size": 26426508
+    },
+    {
+      "path": "textures/br_tex_uzniy.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cad769ccf4b7__br_tex_uzniy.astc.bpc.tmb",
+      "sha256": "ea297160cfd7968df2268cb3e83c22f73e8ec726af2d584048d3cd6c40934b07",
+      "size": 66967
+    },
+    {
+      "path": "textures/event_9may_25.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e5c1c7a68914__event_9may_25.astc.bpc",
+      "sha256": "4d5e173577d1aea9a9691dd93a8c360fbd38c9c1d610fc332fb7797f0a76f1ac",
+      "size": 1841829
+    },
+    {
+      "path": "textures/event_9may_25.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/cc5acd14a000__event_9may_25.astc.bpc.tmb",
+      "sha256": "2833e7544b73a28182bef108aac196356683454ed0ad10991210010114d9e8d8",
+      "size": 8491
+    },
+    {
+      "path": "textures/gui_textures.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/8b2deba35dc2__gui_textures.astc.bpc",
+      "sha256": "3fb9aede9162cca000dc1096316e1294dae2aea61bbce84e107b8091c1b1e56f",
+      "size": 485000128
+    },
+    {
+      "path": "textures/gui_textures.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/06ac92523863__gui_textures.astc.bpc.tmb",
+      "sha256": "9976dc84b0974bd7497b9b5fd51753350967392ae3e9c527fc9f7c8fb4f25850",
+      "size": 987141
+    },
+    {
+      "path": "textures/gui_textures2.astc.bpc",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/d3ab28a091f0__gui_textures2.astc.bpc",
+      "sha256": "7b7d56cea1cd5891694bae24e1d91d628a24f01121f4238888272e5985d720be",
+      "size": 13691668
+    },
+    {
+      "path": "textures/gui_textures2.astc.bpc.tmb",
+      "url": "https://github.com/verik0082025-coder/blackrusisa/releases/download/crown-cache-v1/e195f6b67517__gui_textures2.astc.bpc.tmb",
+      "sha256": "cf71cf15e0903620088407f897ab37bfa57b2c267d199ab82ea7cbd029f8917e",
+      "size": 25485
+    }
+  ]
 }
