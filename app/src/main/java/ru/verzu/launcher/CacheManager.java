@@ -51,9 +51,6 @@ public final class CacheManager {
                 }
 
                 File root = new File(context.getExternalFilesDir(null), "game-cache");
-                if (!root.exists() && !root.mkdirs()) {
-                    throw new Exception("Не удалось создать папку кэша");
-                }
 
                 int total = files.length();
                 int completed = 0;
@@ -73,10 +70,7 @@ public final class CacheManager {
                     if (!target.getCanonicalPath().startsWith(root.getCanonicalPath() + File.separator)) {
                         throw new Exception("Недопустимый путь назначения");
                     }
-                    File parent = target.getParentFile();
-                    if (parent != null && !parent.exists() && !parent.mkdirs()) {
-                        throw new Exception("Не удалось создать папку: " + relativePath);
-                    }
+                    ensureParentDirectories(root, relativePath);
 
                     if (target.isFile() && expectedHash.equals(sha256(target))) {
                         completed++;
@@ -107,6 +101,33 @@ public final class CacheManager {
                 postError(listener, e.getMessage() == null ? "Неизвестная ошибка" : e.getMessage());
             }
         });
+    }
+
+
+    private void ensureParentDirectories(File root, String relativePath) throws Exception {
+        if (root.exists() && !root.isDirectory()) {
+            if (!root.delete()) throw new Exception("Путь к кэшу занят файлом: " + root.getAbsolutePath());
+        }
+        if (!root.exists() && !root.mkdirs() && !root.isDirectory()) {
+            throw new Exception("Не удалось создать папку кэша: " + root.getAbsolutePath());
+        }
+
+        String[] parts = relativePath.split("/");
+        File current = root;
+        for (int i = 0; i < parts.length - 1; i++) {
+            current = new File(current, parts[i]);
+            if (current.exists() && !current.isDirectory()) {
+                if (!current.delete()) {
+                    throw new Exception("Папка заблокирована файлом: " + current.getAbsolutePath());
+                }
+            }
+            if (!current.exists() && !current.mkdirs() && !current.isDirectory()) {
+                throw new Exception("Не удалось создать папку: " + current.getAbsolutePath()
+                        + " (exists=" + current.exists()
+                        + ", isDirectory=" + current.isDirectory()
+                        + ", canWrite=" + current.getParentFile().canWrite() + ")");
+            }
+        }
     }
 
     private String readText(String address) throws Exception {
