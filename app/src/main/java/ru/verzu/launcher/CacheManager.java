@@ -50,7 +50,10 @@ public final class CacheManager {
                     return;
                 }
 
-                File root = new File(context.getExternalFilesDir(null), "game-cache");
+                File externalBase = context.getExternalFilesDir(null);
+                File externalRoot = externalBase == null ? null : new File(externalBase, "game-cache");
+                File root = chooseWritableRoot(externalRoot);
+                File legacyRoot = root.equals(externalRoot) ? null : externalRoot;
 
                 int total = files.length();
                 int completed = 0;
@@ -72,6 +75,14 @@ public final class CacheManager {
                     }
                     ensureParentDirectories(root, relativePath);
 
+                    // Preserve completed files and partial downloads from the previous cache location.
+                    if (legacyRoot != null) {
+                        File oldTarget = new File(legacyRoot, relativePath);
+                        if (!target.exists() && oldTarget.isFile() && expectedHash.equals(sha256(oldTarget))) {
+                            copyFile(oldTarget, target, false);
+                        }
+                    }
+
                     if (target.isFile() && expectedHash.equals(sha256(target))) {
                         completed++;
                         postProgress(listener, completed * 100 / total);
@@ -80,6 +91,10 @@ public final class CacheManager {
 
                     postStatus(listener, "Скачивание: " + relativePath);
                     File temp = new File(target.getAbsolutePath() + ".part");
+                    if (legacyRoot != null && !temp.exists()) {
+                        File oldPart = new File(new File(legacyRoot, relativePath).getAbsolutePath() + ".part");
+                        if (oldPart.isFile()) copyFile(oldPart, temp, false);
+                    }
                     downloadWithResume(url, temp, expectedSize);
 
                     if (!expectedHash.equals(sha256(temp))) {
@@ -103,6 +118,55 @@ public final class CacheManager {
         });
     }
 
+
+    private File chooseWritableRoot(File externalRoot) throws Exception {
+        Exception externalError = null;
+        if (externalRoot != null) {
+            try {
+                ensureWritableDirectory(externalRoot);
+                return externalRoot;
+            } catch (Exception e) {
+                externalError = e;
+            }
+        }
+
+        File internalRoot = new File(context.getFilesDir(), "game-cache");
+        try {
+            ensureWritableDirectory(internalRoot);
+            return internalRoot;
+        } catch (Exception e) {
+            throw new Exception("Не удалось открыть хранилище кэша. Внешнее: "
+                    + (externalError == null ? "недоступно" : externalError.getMessage())
+                    + "; внутреннее: " + e.getMessage());
+        }
+    }
+
+    private void ensureWritableDirectory(File directory) throws Exception {
+        if (directory.exists() && !directory.isDirectory()) {
+            throw new Exception("Путь занят файлом: " + directory.getAbsolutePath());
+        }
+        if (!directory.exists() && !directory.mkdirs() && !directory.isDirectory()) {
+            throw new Exception("Не удалось создать: " + directory.getAbsolutePath());
+        }
+        File probe = new File(directory, ".verzu-write-test");
+        try (FileOutputStream out = new FileOutputStream(probe, false)) {
+            out.write(1);
+            out.flush();
+            out.getFD().sync();
+        } finally {
+            if (probe.exists() && !probe.delete()) probe.deleteOnExit();
+        }
+    }
+
+    private void copyFile(File source, File destination, boolean append) throws Exception {
+        try (InputStream in = new BufferedInputStream(new java.io.FileInputStream(source));
+             FileOutputStream out = new FileOutputStream(destination, append)) {
+            byte[] buffer = new byte[64 * 1024];
+            int count;
+            while ((count = in.read(buffer)) != -1) out.write(buffer, 0, count);
+            out.getFD().sync();
+        }
+    }
 
     private void ensureParentDirectories(File root, String relativePath) throws Exception {
         if (root.exists() && !root.isDirectory()) {
